@@ -1,6 +1,6 @@
-## Overview
+# Overview
 
-## File Structure
+# File Structure
 
 ```plaintext
 /repo-root/
@@ -24,20 +24,20 @@
 │       ├── vm_setup.sh
 │       └── override_firewall_rules.json
 ```
+# Components
+## Access Control
 
-# Access Control
+## Password Policy Enforcement
 
-# Password Policy Enforcement
+## Operating System Hardening
 
-# Operating System Hardening
+## SQL Server Hardening
 
-# SQL Server Hardening
+## Virtual Machine Hardening
 
-# Virtual Machine Hardening
+## Network Hardening
 
-# Network Hardening
+## Logging & Auditing
 
-# Logging & Auditing
-
-# Incident Response
+## Incident Response
 

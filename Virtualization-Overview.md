@@ -4,13 +4,13 @@ Virtualization is partitioning computer resources such as servers, storage, netw
 ***
 
 ##### #NERDALERT😜
-**"Virtual"**, stemming first from the Latin, "virtus," and then the medieval Latin, "virtualis," is a word that has been associated with *excellence* and *effectiveness* since roughly the 14th century. The medieval Latin, "virtualis," meant, "influencing by physical virtues or capabilities," or, "effective with respect to inherent natural qualities."
+> **"Virtual"**, stemming first from the Latin, "virtus," and then the medieval Latin, "virtualis," is a word that has been associated with *excellence* and *effectiveness* since roughly the 14th century. The medieval Latin, "virtualis," meant, "influencing by physical virtues or capabilities," or, "effective with respect to inherent natural qualities."
 
-Over time the meaning has evolved to encompass the idea of something being essentially or effectively true or real, even if not physically or actually so.
+> Over time the meaning has evolved to encompass the idea of something being essentially or effectively true or real, even if not physically or actually so.
 
-In modern usage, "virtual" often means something that exists in a simulation rather than in a physical or literal sense. Using a *virtual meeting* as an example, do we essentially or effectively meet together at 9am for daily standup? Yes. Physically? No. Chances are I'm not even standing up. Probably still eating cereal, and nobody wants to hear that.
+> In modern usage, "virtual" often means something that exists in a simulation rather than in a physical or literal sense. Using a *virtual meeting* as an example, do we essentially or effectively meet together at 9am for daily standup? Yes. Physically? No. Chances are I'm not even standing up. Probably still eating cereal, and nobody wants to hear that.
 
-Bringing it back to computer science, virtualization exists to maximize the *effectiveness* of a machine's CPU, among other functions.
+> Bringing it back to computer science, virtualization exists to maximize the *effectiveness* of a machine's CPU, among other functions.
 
 ***
 

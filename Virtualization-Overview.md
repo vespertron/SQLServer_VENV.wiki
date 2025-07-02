@@ -1,7 +1,7 @@
 # What Is Virtualization
-Virtual
+Virtualization is partitioning computer resources such as servers, storage, networks, and operating systems from a single machine into discrete environments.
 
-### For etymology lovers
+### for etymology lovers (NERD ALERT!!)
 **"Virtual"**, stemming first from the Latin, "virtus," and then the medieval Latin, "virtualis," is a word that has been associated with *excellence* and *effectiveness* since roughly the 14th century. The medieval Latin, "virtualis," meant, "influencing by physical virtues or capabilities," or, "effective with respect to inherent natural qualities."
 
 Over time the meaning has evolved to encompass the idea of something being essentially or effectively true or real, even if not physically or actually so.
@@ -9,11 +9,6 @@ Over time the meaning has evolved to encompass the idea of something being essen
 In modern usage, "virtual" often means something that exists in a simulation rather than in a physical or literal sense.
 
 Bringing it back to computer science, virtualization exists to maximize the *effectiveness* of a machine's CPU 
-
-# Why Use Virtualization
-## In General
-
-## For Data Environments Specifically
 
 # How To
 ## Pre-requisites

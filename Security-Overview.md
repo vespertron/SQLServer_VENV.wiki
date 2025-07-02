@@ -1,6 +1,6 @@
-# Overview
+Core principles, practices, and configurations to ensure the security of all layers and environments.
 
-# File Structure
+# Repository Structure
 
 ```plaintext
 /repo-root/
@@ -14,16 +14,19 @@
 │   └── dev_firewall_rules.json
 ├── environments/    # Could be in /infrastructure/terraform
 │   ├── dev/
-│   │   ├── vm_setup.sh
-│   │   ├── sql_config.ini
 │   │   └── override_firewall_rules.json
 │   ├── staging/
-│   │   ├── vm_setup.sh
 │   │   └── override_firewall_rules.json
 │   └── prod/
-│       ├── vm_setup.sh
 │       └── override_firewall_rules.json
 ```
+# Security Design Principles
+- **Lease Privilege Access**: Only grant access required to perform specific duties.
+- **Environmental Isolation**: Dev, staging, and production environments are fully isolated.
+- **Immutable Infrastructure**: No in-place changes to production servers. All updates must go through version-controlled code.
+- **Auditability & Compliance**: All security changes must be tracked via pull requests and approved by at least one reviewer.
+- **Devense in Depth**: We apply layered security across network, OS, database, and application layers.
+
 # Components
 ## Access Control
 

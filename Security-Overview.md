@@ -27,6 +27,40 @@ Core principles, practices, and configurations to ensure the security of all lay
 - **Auditability & Compliance**: All security changes must be tracked via pull requests and approved by at least one reviewer.
 - **Devense in Depth**: We apply layered security across network, OS, database, and application layers.
 
+# Hardening Guidelines
+All hosts follow documented hardening policies located in `security\hardening_guidelines.md`, which include:
+- Disabling unused services
+- Enabling OS-level firewall
+- Applying latest patches and updates
+- Securing SQL Server and virtual machines
+
+### Risks of skipping hardening guidelines
+**Risk:** *System Compromise via Default Services*
+- **Example**: Leaving RDP or SMB ports open on a VM in production allows attackers to brute-force credentials or exploit known vulnerabilities (e.g., EternalBlue)
+- **Impact**: Unauthorized remote access, ransomware installation, lateral movement across network.
+
+# Firewall Rules
+Firewall rules are enforced per environment. The base rules are defined in:
+- `dev_firewall_rules.json`
+- `staging_firewall_rules.json`
+- `prod_firewall_rules.json`
+
+Environment folders may contain an `override_firewall_rules.json` file if certain deviations are required (e.g., open SSH in dev).
+
+### Risks of Misconfigured Firewall Rules
+**Risk:** *Exposed Internal Resources to the Internet*
+- **Example:** A developer accidentally opens port `1433` to `0.0.0.0/0` in `prod_firewall_rules.json`.
+- **Impact:** SQL Server is publicly accessible, inviting brute-force attacks, SQL injection attempts, or database dumps.
+
+# SIEM & Monitoring
+We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal)** as a centralized SIEM system to: 
+- Aggregate logs across all environments
+- Monitor for suspicious activity
+- Alert on anomalies in real-time
+- Support compliance reporting and forensic analysis
+
+### 
+
 # Components
 ## Access Control
 
@@ -44,3 +78,4 @@ Core principles, practices, and configurations to ensure the security of all lay
 
 ## Incident Response
 
+![Trojan Horse](https://cdn2.picryl.com/photo/2016/12/31/the-trojan-horse-15cfe8-1024.jpg)

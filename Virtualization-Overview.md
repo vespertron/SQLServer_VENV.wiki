@@ -1,5 +1,5 @@
 # What Is Virtualization
-Virtualization is partitioning computer resources such as servers, storage, networks, and operating systems from a single machine into discrete environments.
+Virtualization is partitioning computer resources such as servers, storage, networks, and operating systems from a single physical machine into discrete environments.
 
 ***
 

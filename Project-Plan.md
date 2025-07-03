@@ -43,7 +43,7 @@
 
 
 # Tip for Parallelizing
-Things that can be done while setting up virtualization (like external storage or VLAN signoff):
+*Things that can be done while setting up virtualization (like external storage or VLAN signoff):*
 
 - Start mocking up schema designs and ERDs
 - Write standalone stored procedures

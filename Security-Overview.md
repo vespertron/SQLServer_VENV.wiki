@@ -21,11 +21,11 @@ Core principles, practices, and configurations to ensure the security of all lay
 │       └── override_firewall_rules.json
 ```
 # Security Design Principles
-- **Least Privilege Access**: Only grant access required to perform specific duties.
+- **Least Privilege Access**: Only grant access required to perform specific duties. This is visualized in the `security/access-control-matrix.xlsx`.
 - **Environmental Isolation**: Dev, staging, and production environments are fully isolated.
-- **Immutable Infrastructure**: No in-place changes to production servers. All updates must go through version-controlled code.
+- **Immutable Infrastructure**: No in-place changes to production servers. All updates must go through version-controlled code. The `ci-cd/github-actions/build-and-deploy` files guide code changes through environments.
 - **Auditability & Compliance**: All security changes must be tracked via pull requests and approved by at least one reviewer.
-- **Devense in Depth**: We apply layered security across network, OS, database, and application layers.
+- **Defense in Depth**: We apply layered security across network, OS, database, and application layers.
 
 # Hardening Guidelines
 *Hardening refers to the process of securing a system or network by reducing its vulnerabilities and attack surface. This involves removing unnecessary software, disabling unused services, applying security patches, and configuring settings to enhance protection.*

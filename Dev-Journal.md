@@ -1,6 +1,6 @@
 # 250702
 ## Objectives
-- discovery
+- Discovery
 
 ## Delivered
 - complete(?) [folder structure](https://github.com/vespertron/SQLServer_VENV/tree/main) including mostly-empty virtual machine infrastructure-as-code, git flow, security, and database

@@ -86,7 +86,7 @@ We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overv
 - **Security Engineer / Security Architect:** Defines and audits policies
 - **DevOps Engineer / Infrastructure Engineer:** Implements firewalls, access, and monitoring
 - **Database Administrator (DBA):** Secures data systems and applies SQL Server hardening
-- **Compliance Officer / Auditor:** Proves evidence of policy enforcement and risk mitigation
+- **Compliance Officer / Auditor:** Assures the quality of policy enforcement and risk mitigation practices
 - **Developers (especially full-stack and backend):** Understand what they can/cannot access and why
 - **Engineering Managers / Tech Leads:** Provides governance, onboarding, and risk oversight
 

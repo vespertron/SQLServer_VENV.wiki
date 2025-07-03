@@ -108,3 +108,6 @@ ORDER BY total_worker_time DESC;
 
 -- Force update statistics (use sparingly)
 UPDATE STATISTICS HR_Employees;
+```
+
+![train on tracks](https://images.stockcake.com/public/1/1/8/11890e0f-9899-4533-bf93-245f5359ae8a/misty-rail-morning-stockcake.jpg)

@@ -1,10 +1,13 @@
-## What is "System-Level"
+# What
+### System Level
 
-## What is "Multi-Tenant"
+### Multi-Tenant
 
-## When is this Valuable?
+# When
 
-## Cheat Sheet
+# How
+
+# Cheat Sheet
 
 | Practice | Why It Matters |
 |---|---|

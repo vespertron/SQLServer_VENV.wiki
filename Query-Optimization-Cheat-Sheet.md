@@ -1,9 +1,9 @@
-# 📘 Query Optimization Cheat Sheet  
+# Query Optimization Cheat Sheet  
 _For CentralServicesDB (Shared Services Platform)_
 
 ---
 
-## ✅ General Best Practices
+## General Best Practices
 
 | Technique | Description |
 |----------|-------------|
@@ -23,6 +23,17 @@ _For CentralServicesDB (Shared Services Platform)_
 SELECT FirstName, LastName
 FROM HR_Employees
 WHERE SubsidiaryID = 101 AND Department = 'Sales';
+```
 
 Uses composite index: `IX_HR_Employees_Subsidiary_Department`
+
+### IT: Lookup employee’s assigned assets
+```sql
+SELECT AssetType, PurchaseDate
+FROM IT_Assets
+WHERE AssignedToEmployeeID = 2003 AND SubsidiaryID = 101;
+```
+
+Uses composite index: IX_IT_Assets_Employee_Subsidiary
+
 

@@ -1,1 +1,1 @@
-Author: [Vesper Annstas](https://www.linkedin.com/in/vesperannstas/)
+Have a great day! -[Vesper Annstas](https://www.linkedin.com/in/vesperannstas/)

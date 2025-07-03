@@ -28,7 +28,7 @@ Core principles, practices, and configurations to ensure the security of all lay
 - **Devense in Depth**: We apply layered security across network, OS, database, and application layers.
 
 # Hardening Guidelines
-Hardening refers to the process of securing a system or network by reducing its vulnerabilities and attack surface. This involves removing unnecessary software, disabling unused services, applying security patches, and configuring settings to enhance protection.
+*Hardening refers to the process of securing a system or network by reducing its vulnerabilities and attack surface. This involves removing unnecessary software, disabling unused services, applying security patches, and configuring settings to enhance protection.*
 
 All hosts follow documented hardening policies located in `security\hardening_guidelines.md`, which include:
 - Disabling unused services
@@ -42,7 +42,7 @@ All hosts follow documented hardening policies located in `security\hardening_gu
 - **Impact**: Unauthorized remote access, ransomware installation, lateral movement across network.
 
 # Firewall Rules
-A firewall is a network security device or software that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between a trusted network (like a home or office network) and untrusted networks (like the internet), preventing unauthorized access and malicious activity.
+*A firewall is a network security device or software that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between a trusted network (like a home or office network) and untrusted networks (like the internet), preventing unauthorized access and malicious activity.*
 
 Firewall rules are enforced per environment. The base rules are defined in:
 - `dev_firewall_rules.json`

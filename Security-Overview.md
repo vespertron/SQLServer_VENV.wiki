@@ -51,7 +51,7 @@ Firewall rules are enforced per environment. The base rules are defined in:
 
 Environment folders may contain an `override_firewall_rules.json` file if certain deviations are required (e.g., open SSH in dev).
 
-### Risks of Misconfigured Firewall Rules
+### Risks of misconfigured firewall rules
 **Risk:** *Exposed Internal Resources to the Internet*
 - **Example:** A developer accidentally opens port `1433` to `0.0.0.0/0` in `prod_firewall_rules.json`.
 - **Impact:** SQL Server is publicly accessible, inviting brute-force attacks, SQL injection attempts, or database dumps.
@@ -81,5 +81,14 @@ We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overv
 ## Logging & Auditing
 
 ## Incident Response
+
+# Who Cares?
+- **Security Engineer / Security Architect:** Defines and audits policies
+- **DevOps Engineer / Infrastructure Engineer:** Implements firewalls, access, and monitoring
+- **Database Administrator (DBA):** Secures data systems and applies SQL Server hardening
+- **Compliance Officer / Auditor:** Proves evidence of policy enforcement and risk mitigation
+- **Developers (especially full-stack and backend):** Understand what they can/cannot access and why
+- **Engineering Managers / Tech Leads:** Provides governance, onboarding, and risk oversight
+
 
 ![Trojan Horse](https://cdn2.picryl.com/photo/2016/12/31/the-trojan-horse-15cfe8-1024.jpg)

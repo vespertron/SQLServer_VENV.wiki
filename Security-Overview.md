@@ -57,7 +57,7 @@ Environment folders may contain an `override_firewall_rules.json` file if certai
 - **Impact:** SQL Server is publicly accessible, inviting brute-force attacks, SQL injection attempts, or database dumps.
 
 # SIEM & Monitoring
-We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal)** as a centralized SIEM system to: 
+We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal)** as a centralized **Security Information & Event Management** system to: 
 - Aggregate logs across all environments
 - Monitor for suspicious activity
 - Alert on anomalies in real-time
@@ -66,21 +66,21 @@ We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overv
 ### 
 
 # Components
-## Access Control
+### Access Control
 
-## Password Policy Enforcement
+### Password Policy Enforcement
 
-## Operating System Hardening
+### Operating System Hardening
 
-## SQL Server Hardening
+### SQL Server Hardening
 
-## Virtual Machine Hardening
+### Virtual Machine Hardening
 
-## Network Hardening
+### Network Hardening
 
-## Logging & Auditing
+### Logging & Auditing
 
-## Incident Response
+### Incident Response
 
 # Who Cares?
 - **Security Engineer / Security Architect:** Defines and audits policies
@@ -89,6 +89,7 @@ We use **[Azure Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overv
 - **Compliance Officer / Auditor:** Assures the quality of policy enforcement and risk mitigation practices
 - **Developers (especially full-stack and backend):** Understand what they can/cannot access and why
 - **Engineering Managers / Tech Leads:** Provides governance, onboarding, and risk oversight
-
+<br>
+<br>
 
 ![Trojan Horse](https://cdn2.picryl.com/photo/2016/12/31/the-trojan-horse-15cfe8-1024.jpg)

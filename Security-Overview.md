@@ -21,13 +21,15 @@ Core principles, practices, and configurations to ensure the security of all lay
 │       └── override_firewall_rules.json
 ```
 # Security Design Principles
-- **Lease Privilege Access**: Only grant access required to perform specific duties.
+- **Least Privilege Access**: Only grant access required to perform specific duties.
 - **Environmental Isolation**: Dev, staging, and production environments are fully isolated.
 - **Immutable Infrastructure**: No in-place changes to production servers. All updates must go through version-controlled code.
 - **Auditability & Compliance**: All security changes must be tracked via pull requests and approved by at least one reviewer.
 - **Devense in Depth**: We apply layered security across network, OS, database, and application layers.
 
 # Hardening Guidelines
+Hardening refers to the process of securing a system or network by reducing its vulnerabilities and attack surface. This involves removing unnecessary software, disabling unused services, applying security patches, and configuring settings to enhance protection.
+
 All hosts follow documented hardening policies located in `security\hardening_guidelines.md`, which include:
 - Disabling unused services
 - Enabling OS-level firewall
@@ -40,6 +42,8 @@ All hosts follow documented hardening policies located in `security\hardening_gu
 - **Impact**: Unauthorized remote access, ransomware installation, lateral movement across network.
 
 # Firewall Rules
+A firewall is a network security device or software that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between a trusted network (like a home or office network) and untrusted networks (like the internet), preventing unauthorized access and malicious activity.
+
 Firewall rules are enforced per environment. The base rules are defined in:
 - `dev_firewall_rules.json`
 - `staging_firewall_rules.json`

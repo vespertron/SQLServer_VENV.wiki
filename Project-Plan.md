@@ -1,3 +1,11 @@
+Task details and status can be viewed on this [Trello Board](https://trello.com/b/RnV4u78D/sql-server-system-database-administration)
+
+
+***
+
+
+
+
 # Phase 1: Virtualization Foundation
 *Goal: Provision secure, scalable infrastructure for DB and app environments.*
 

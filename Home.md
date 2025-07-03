@@ -1,4 +1,17 @@
-**Hey there!** Please see the knowledge-sharing articles in the menu to the right:
-<br>
-<br>
-![hand pointing to the right](https://t3.ftcdn.net/jpg/01/08/98/84/360_F_108988422_Ydtdqy7mnEXLqSG3IfgndawPvRlAg3Z4.jpg)
+# Project Documents
+- [Project Plan](https://github.com/vespertron/SQLServer_VENV/wiki/Project-Plan)
+- [Query Optimization Cheat Sheet](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization-Cheat-Sheet)
+
+***
+
+# Articles
+### Systems Administration
+- [Planning a Virtual Environment: Lessons From the Ground Up](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
+- [Security Overview](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
+
+***
+
+### Database Administration
+- [Best Practices for System-Level Multi-Tenant Design](https://github.com/vespertron/SQLServer_VENV/wiki/Best-Practices-for-System%E2%80%90Level-Multi%E2%80%90Tenant-Design)
+
+

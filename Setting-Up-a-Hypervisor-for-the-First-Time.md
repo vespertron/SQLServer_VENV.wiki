@@ -1,3 +1,5 @@
+Before you start spinning up VMs, it’s essential to audit your host machine. This guide helps you assess **capacity, compatibility, and best practices** before installing Hyper-V or any virtualization platform.
+
 # Know Your Host
 To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine. You can find these in your system information tool. 
 
@@ -66,7 +68,7 @@ Hyper-V may require recent OS features or security patches to run reliably.
 | **Backup method** | So you can restore the host or export configs if needed |
 
 #### Notes:
-- **Virtualization Enabled (Yes/No)**: If you query `systeminfo` in PowerShell and you don't see, `Virtualization Enabled in Firmware: Yes` but instead see something like, `Hyper-V Requirements: A hypervisor has been detected...`, then Virtualization *is* enabled. 👍
+- **Virtualization Enabled (Yes/No)**: ⚠️ If virtualization extensions aren’t enabled in BIOS, Hyper-V won’t work at all. If you query `systeminfo` in PowerShell and you don't see, `Virtualization Enabled in Firmware: Yes` but instead see something like, `Hyper-V Requirements: A hypervisor has been detected...`, then Virtualization *is* enabled. 👍
 <br>
 
 - **ECC Memory (Yes/No)**: **Error-Correcting Code memory** (ECC) is special RAM that can detect and correct single-bit memory errors automatically. It's used in servers, hypervisors in production, financial, medical, scientific systems, basically anywhere that **reliability is critical**. Believe it or not, cosmic rays / background radiation, electrical interference, overheading, static discharges / power surges, defective RAM, and overclocking can silently switch a 1 to a 0. This tiny change can corrupt a running application, crash the OS, mangle a database entry, and cause a VM to behave unpredictably. If you query `Get-CimInstance Win32_PhysicalMemory` and your `DataWidth` = `TotalWidth`, then ECC is *not* enabled. 👎 While cheaper and more common for home labs, testing, and light virtualization, this **not ideal for enterprise-grade hosting**. In ECC RAM, `TotalWidth` is usually **72 bits** (64 data + 8 ECC).
@@ -84,6 +86,7 @@ Hyper-V may require recent OS features or security patches to run reliably.
 [PowerShell Shortcuts](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
 
 # Choose a Hypervisor
+Once you know your host is capable, your next step is choosing a hypervisor. Hyper-V is built into Windows Pro/Enterprise, but others like VMware Workstation or VirtualBox may suit different use cases. We’ll be using Hyper-V in this series.
 
 # Prepare Your Foundation
 

@@ -6,7 +6,7 @@
 <br>
 <img src="https://media.tenor.com/7Cpec6v3Xc4AAAAM/office-space-bill.gif" width="250">
 
-***
+
 ***
 
 # Articles
@@ -15,10 +15,9 @@
 - [Planning a Virtual Environment: Lessons From the Ground Up](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
-***
-
 ### Database Administration
 - [Best Practices for System-Level Multi-Tenant Design](https://github.com/vespertron/SQLServer_VENV/wiki/Best-Practices-for-System%E2%80%90Level-Multi%E2%80%90Tenant-Design)
 
+<br>
 <img src="https://dvdmedia.ign.com/dvd/image/SCHOOL_OF_ROCK_16X9-3.jpg" width="250">
 

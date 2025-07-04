@@ -13,7 +13,7 @@
 # Articles
 
 ### Systems Administration
-- [Planning a Virtual Environment: Lessons From the Ground Up](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
+- [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
 - [Know Your Host: Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Setting-Up-a-Hypervisor-for-the-First-Time)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)

@@ -10,16 +10,14 @@ To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checkl
 
 ### 1. Processor (CPU)
 VMs need virtual CPUs (vCPUs), and you need to know how many physical cores you have to avoid overcommitting.
-<br>
-*In **PowerShell**, type,* `Get-CimInstance -ClassName Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors`.
 - **Vendor & Model** (e.g., Intel Xeon Gold 6226, AMD EPYC)
 - **Core Count** (physical and logical)
 - **Virtualization Support**: Must support **Intel VT-x / AMD-V** (usually enabled in BIOS)
 - **Hyperthreading**: Enabled?
-<br>
 
-##### Note:
-If you query `systeminfo` in PowerShell and you don't see,`Virtualization Enabled in Firmware: Yes` but instead see something like, `Hyper-V Requirements: A hypervisor has been detected...`, then Virtualization *is* enabled. 👍
+##### Notes:
+- **Virtualization Enabled (Yes/No)**: If you query `systeminfo` in PowerShell and you don't see, `Virtualization Enabled in Firmware: Yes` but instead see something like, `Hyper-V Requirements: A hypervisor has been detected...`, then Virtualization *is* enabled. 👍
+- **ECC Memory (Yes/No)**: **Error-Correcting Code memory** (ECC) is special RAM that can detect and correct single-bit memory errors automatically. It's used in servers, hypervisors in production, financial, medical, scientific systems, basically anywhere that **reliability is critical**. Believe it or not, cosmic rays / background radiation, electrical interference, overheading, static discharges / power surges, defective RAM, and overclocking can silently switch a 1 to a 0. This tiny change can corrupt a running application, crash the OS, mangle a database entry, and cause a VM to behave unpredictably. If you query `Get-CimInstance Win32_PhysicalMemory` and your `DataWidth` = `TotalWidth`, then **Error-Correcting Code** is *not* enabled. 👎 While cheaper and more common for home labs, testing, and light virtualization, this **not ideal for enterprise-grade hosting**. In ECC RAM, `TotalWidth` is usually **72 bits** (64 data + 8 ECC).
 
 ### 2. Memory (RAM)
 You’ll reserve ~4–8 GB for the host OS, and allocate the rest to VMs. Dynamic Memory can help but needs planning.

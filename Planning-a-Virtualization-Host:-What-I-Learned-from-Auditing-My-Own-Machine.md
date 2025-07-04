@@ -1,0 +1,40 @@
+I built this environment from scratch to sharpen my infrastructure skills and deepen my understanding of how virtualization supports **modern data platforms**. As someone with a background in **data analytics** and **database administration**, I wanted hands-on experience planning virtual environments — from **auditing host capacity** to **configuring Hyper-V** and **planning workload separation**. This project reflects my commitment to bridging data and infrastructure, and to being the kind of technologist who can partner seamlessly with IT, DevOps, and engineering teams.
+
+## Here’s what I audited using PowerShell:
+
+- 🖥 **Processor (CPU)** → Model, physical cores, logical threads
+- 🧠 **Memory (RAM)** → Capacity, ECC support
+- 💾 **Storage** → Disk type (SSD/HDD/NVMe), capacity
+- 🌐 **Network (NIC)** → Adapter count, speed
+- 🛡 **Firmware & Security** → Virtualization support, Secure Boot
+- 🧱 **Operating System** → Version, edition, power plan, license status
+- 🛠 **Hyper-V Role + Updates** → Installed or not, and update health
+
+## Surprising Takeaways
+
+- ECC memory ≠ default — most laptops don’t support it
+- Hyper-V isn't active just because virtualization is enabled
+- Windows Update logs are… an adventure 😅
+- Wi-Fi ≠ ideal for virtualization labs (600 Mbps ≠ server-grade)
+
+📊 I also built a system inventory template to document it all:
+- Resource categories
+- Audit commands
+- Interpretation logic
+- Room for notes & change tracking
+
+This becomes your foundation for VM planning, host capacity management, and repeatable deployment.
+
+✅ Next steps in my virtual lab
+- Enable Hyper-V
+- Plan resource allocation for DB, File Share, Web API, AD
+- Separate workloads across VMs for performance and security
+- Document everything
+
+**LSS** - If you're planning virtualization, start with the host.
+<br>
+If you'd like a copy of the template I made, [you can find it here](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx).
+<br>
+If you'd like the **Short-Story-Long** 😱 you can find that monstrosity [here](https://github.com/vespertron/SQLServer_VENV/wiki/Setting-Up-a-Hypervisor-for-the-First-Time).
+
+#virtualization #hyperv #sysadmin #homelab #techblog #powershell #infrastructure #windows #vm #dataplatform #homelabjourney

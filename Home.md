@@ -1,13 +1,19 @@
 # Project Documents
+
 - [Project Plan](https://github.com/vespertron/SQLServer_VENV/wiki/Project-Plan)
 - [Query Optimization Cheat Sheet](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization-Cheat-Sheet)
 
+<br>
+<img src="https://media.tenor.com/7Cpec6v3Xc4AAAAM/office-space-bill.gif" width="250">
+
+***
 ***
 
 # Articles
+
 ### Systems Administration
 - [Planning a Virtual Environment: Lessons From the Ground Up](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
-- [Security Overview](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
+- [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
 ***
 

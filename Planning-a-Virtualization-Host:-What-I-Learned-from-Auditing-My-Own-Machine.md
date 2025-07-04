@@ -36,9 +36,9 @@ This becomes your foundation for VM planning, host capacity management, and repe
 
 ***
 
-If you'd like a copy of the VM Planning template I made, [you can find it here](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx).
+If you'd like a copy of the **VM Planning template** I made, [you can find it here](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx).
 <br>
-If you prefer a simple PowerShell cheat sheet, [here you go](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1).
+If you prefer a simple **PowerShell cheat sheet**, [here you go](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1).
 <br>
 If you'd like the **Short-Story-Long** 😱 you can find that monstrosity [here](https://github.com/vespertron/SQLServer_VENV/wiki/Setting-Up-a-Hypervisor-for-the-First-Time).
 

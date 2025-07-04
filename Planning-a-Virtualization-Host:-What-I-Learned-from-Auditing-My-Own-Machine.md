@@ -76,7 +76,8 @@ With all this in mind, here is my [new VM Resource Allocation Plan](https://gith
 
 ***
 
-**LSS** - If you're planning virtualization, start with the host. It'll help you evaluate the feasibility of your project and define your strategy.
+## LSS
+If you're planning virtualization, start with the host. It'll help you evaluate the feasibility of your project and define your strategy.
 <br>
 <br>
 

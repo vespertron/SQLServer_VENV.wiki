@@ -13,9 +13,12 @@
 # Articles
 
 ### Systems Administration
+##### Step-by-Step
+1. [Know Your Host: Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Preparing-Your-Windows-Machine-for-Virtualization:-What-to-Check-First)
+
+##### Abstract
 - [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Why-Virtualization-Matters:-A-Hands%E2%80%90On-Guide-to-Building-Isolated,-Scalable-Environments)
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
-- [Know Your Host: Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Preparing-Your-Windows-Machine-for-Virtualization:-What-to-Check-First)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
 ### Database Administration

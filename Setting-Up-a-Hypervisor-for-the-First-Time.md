@@ -18,6 +18,9 @@ VMs need virtual CPUs (vCPUs), and you need to know how many physical cores you 
 - **Hyperthreading**: Enabled?
 <br>
 
+##### Note:
+If you query `systeminfo` in PowerShell and you don't see,`Virtualization Enabled in Firmware: Yes` but instead see something like, `Hyper-V Requirements: A hypervisor has been detected...`, then Virtualization *is* enabled. 👍
+
 ### 2. Memory (RAM)
 You’ll reserve ~4–8 GB for the host OS, and allocate the rest to VMs. Dynamic Memory can help but needs planning.
 - **Total Installed RAM**

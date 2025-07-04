@@ -18,7 +18,7 @@ I built this environment from scratch to sharpen my infrastructure skills and be
 ### 😮 Surprising Takeaways
 - ECC memory isn’t standard — most laptops don’t support it  
 - Hyper-V ≠ “on” just because virtualization is enabled  
-- Windows Update logs are… *an adventure* 😅  
+- Windows Update logs are… an adventure  
 - Wi-Fi ≠ server-grade networking (600 Mbps doesn’t cut it)
 
 ---

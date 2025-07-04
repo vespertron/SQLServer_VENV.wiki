@@ -1,5 +1,5 @@
 # Know Your Host
-To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine:
+To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine. You can find these in your system information tool. Press `Win + R` -> type `msinfo32` -> press Enter on a Windows machine.
 <br>
 
 ### 1. Processor (CPU)

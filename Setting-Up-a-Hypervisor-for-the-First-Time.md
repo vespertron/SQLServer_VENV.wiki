@@ -2,7 +2,7 @@
 To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine. You can find these in your system information tool. 
 
 *To get started:* 
-1. Download this [vm_planning_template.xlsx](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx) to store your answers.
+1. Download this [vm_planning_template.xlsx](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx) for line-by-line PowerShell commands and to store your answers.
 2. On a Windows machine go to the Start menu, search "**Windows PowerShell**," *right-click* on Windows PowerShell, and select "**Run as administrator**".
 <br>
 

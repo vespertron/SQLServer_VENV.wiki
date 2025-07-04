@@ -1,9 +1,17 @@
 # Know Your Host
-To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine. You can find these in your system information tool. Press `Win + R` -> type `msinfo32` -> press Enter on a Windows machine.
+To plan capacity, prevent bottlenecks, and ensure compatibility, here's a checklist of what you need to know about your host machine. You can find these in your system information tool. 
+
+*To get started:* 
+1. Download this [vm_planning_template.xlsx](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx) to store your answers.
+2. On a Windows machine go to the Start menu, search "**Windows PowerShell**," *right-click* on Windows PowerShell, and select "**Run as administrator**".
 <br>
+
+## What You Need to Know
 
 ### 1. Processor (CPU)
 VMs need virtual CPUs (vCPUs), and you need to know how many physical cores you have to avoid overcommitting.
+<br>
+*In **PowerShell**, type,* `Get-CimInstance -ClassName Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors`.
 - **Vendor & Model** (e.g., Intel Xeon Gold 6226, AMD EPYC)
 - **Core Count** (physical and logical)
 - **Virtualization Support**: Must support **Intel VT-x / AMD-V** (usually enabled in BIOS)
@@ -23,6 +31,8 @@ Storage type impacts VM speed. Use fast storage (SSD/NVMe) for VM OS/data, and s
 - Capacity and Free Space
 - Partitioning: OS volume vs data volume
 - Performance: IOPS and throughput per disk
+
+[PowerShell Shortcuts](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
 
 # Choose a Hypervisor
 

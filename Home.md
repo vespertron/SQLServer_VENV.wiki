@@ -20,4 +20,5 @@
 ### Database Administration
 - [Best Practices for System-Level Multi-Tenant Design](https://github.com/vespertron/SQLServer_VENV/wiki/Best-Practices-for-System%E2%80%90Level-Multi%E2%80%90Tenant-Design)
 
+<img src="https://dvdmedia.ign.com/dvd/image/SCHOOL_OF_ROCK_16X9-3.jpg" width="250">
 

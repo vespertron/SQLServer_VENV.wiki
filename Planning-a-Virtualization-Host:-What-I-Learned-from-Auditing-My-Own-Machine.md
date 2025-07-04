@@ -82,7 +82,7 @@ That’s **9–27 virtual machines**… on a personal laptop 😅
 
 ---
 
-So… I set out to simulate an on-prem architecture and ended up planning a hybrid model with cloud integration. Sounds like the future found me anyway 😉
+So… I set out to simulate an **on-prem architecture** and ended up planning a **hybrid model with cloud integration**. Sounds like the future found me anyway 😉
 
 ---
 

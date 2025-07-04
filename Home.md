@@ -14,6 +14,7 @@
 
 ### Systems Administration
 - [Planning a Virtual Environment: Lessons From the Ground Up](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtual-Environment:-Lessons-from-the-Ground-Up)
+- [Setting Up a Hypervisor for the First Time](https://github.com/vespertron/SQLServer_VENV/wiki/Setting-Up-a-Hypervisor-for-the-First-Time)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
 ### Database Administration

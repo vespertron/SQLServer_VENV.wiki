@@ -70,7 +70,7 @@ This lets me run just **3 SQL VMs, 3 API VMs, 1 AD, 1 FileShare** = ~8 VMs inste
 | Full dev cycle + migrate to ADF | ✅ Definitely doable |
 <br>
 
-**Welp**... I *was* planning to simulate an on-prem environment in this repository *and then* migrate the whole thing to **Azure Data Factory**... but it sounds like I may end up using ADF a little sooner than I had intended. Implementing more modern data foundation from the start? Oh, darn...
+**Welp**... I *was* planning to [simulate an on-prem environment](https://github.com/vespertron/SQLServer_VENV) *and then* [migrate the whole thing](https://github.com/vespertron/AzureDataFactory_Migration) to **Azure Data Factory**... but it sounds like I may end up using ADF a little sooner than I had intended. Implementing more modern data foundation from the start? Oh, darn...
 
 With all this in mind, here is my [new VM Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_plan.xlsx).
 

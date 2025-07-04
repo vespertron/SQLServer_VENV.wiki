@@ -34,11 +34,45 @@ This becomes your foundation for VM planning, host capacity management, and repe
 - Separate workloads across VMs for performance and security
 - Document everything
 
-##### There's a kicker, though
-My imaginary business case is that there is a parent company providing centralized services to at least two subsidiary companies. Keeping companies, interests and workflow environments discrete roughly means creating a separate `Dev`, `Staging`, and `Prod` VM for **SQL Server, Web/API, File Sharing, and Active Directory** *for each company*.
+#### There's a kicker, though
+The imaginary business case that I'm using to guide these activities is that there is a parent company providing centralized services to at least two subsidiary companies. Keeping companies, interests and workflow environments discrete roughly means creating a separate `Dev`, `Staging`, and `Prod` VM for **SQL Server, Web/API, File Sharing, and Active Directory** *for each company*. That means I'd be setting up *9-27 virtual machines* on my little home laptop. Can I even do that?
 
-##### Feasibility Check
+Answer: **Not so much!!**
+
+#### Feasibility Check
 Even a stripped-down model with **1 DB + 1 Web/App + 1 Shared AD** per environment, that uses approximately **27–36 GB RAM, 18–24 vCPUs**. That's uncomfortably close to or over my host's limits. 😬
+
+#### Recommendation: Optimize by Environment Type
+
+###### Option 1: Combine Environments on Shared VMs
+- Create a single VM for all Dev SQL instances (multi-tenant style)
+- Same for Staging and Prod
+- Use folders, DB names, and connection strings to separate subsidiaries
+This lets me run just **3 SQL VMs, 3 API VMs, 1 AD, 1 FileShare** = ~8 VMs instead of 20+
+
+###### Option 2: Cycle Environments Temporarily
+- Only run **dev + 1 staging + 1 prod** at a time
+- Pause/shutdown others
+- Rotate workloads to test configurations
+
+###### Option 3: Hybrid with Azure for Staging/Prod
+- Run dev workloads locally
+- Use Azure for prod or staging (even using free/low-tier options)
+- Still use ADF to pull from your local SQL/dev environments
+
+#### TL;DR: What Can I Realistically Run?
+| Goal | Feasible on Host? |
+|---|---|
+| Full 9-environment separation | ❌ Not fully feasible |
+| Combined/shared-environment model | ✅ Yes |
+| 3–5 active VMs with isolated roles | ✅ Yes |
+| 8+ VMs with care (light workloads) | ⚠️ Risky, needs tuning |
+| Full dev cycle + migrate to ADF | ✅ Definitely doable |
+<br>
+
+**Welp**... I *was* planning to simulate an on-prem environment in this repository *and then* migrate the whole thing to **Azure Data Factory**... but it sounds like I may end up using ADF a little sooner than I had intended. Implementing more modern data foundation from the start? Oh, darn...
+
+With all this in mind, here is my [new VM Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_plan.xlsx).
 
 ***
 

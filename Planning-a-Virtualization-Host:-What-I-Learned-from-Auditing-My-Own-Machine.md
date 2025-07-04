@@ -18,7 +18,7 @@ I built this environment from scratch to sharpen my infrastructure skills and de
 - Windows Update logs are… an adventure 😅
 - Wi-Fi ≠ ideal for virtualization labs (600 Mbps ≠ server-grade)
 
-📊 I also built a system inventory template to document it all:
+## I also built a system inventory template to document it all:
 - Resource categories
 - Audit commands
 - Interpretation logic
@@ -26,7 +26,9 @@ I built this environment from scratch to sharpen my infrastructure skills and de
 
 This becomes your foundation for VM planning, host capacity management, and repeatable deployment.
 
-✅ Next steps in my virtual lab
+***
+
+## Next steps in my virtual lab
 - Enable Hyper-V
 - Plan resource allocation for DB, File Share, Web API, AD
 - Separate workloads across VMs for performance and security
@@ -35,9 +37,14 @@ This becomes your foundation for VM planning, host capacity management, and repe
 ##### There's a kicker, though
 My imaginary business case is that there is a parent company providing centralized services to at least two subsidiary companies. Keeping companies, interests and workflow environments discrete roughly means creating a separate `Dev`, `Staging`, and `Prod` VM for **SQL Server, Web/API, File Sharing, and Active Directory** *for each company*.
 
-**LSS** - If you're planning virtualization, start with the host. It'll help you evaluate the feasibility of your project and define your strategy.
+##### Feasibility Check
+Even a stripped-down model with **1 DB + 1 Web/App + 1 Shared AD** per environment, that uses approximately **27–36 GB RAM, 18–24 vCPUs**. That's uncomfortably close to or over my host's limits. 😬
 
 ***
+
+**LSS** - If you're planning virtualization, start with the host. It'll help you evaluate the feasibility of your project and define your strategy.
+<br>
+<br>
 
 If you'd like a copy of the **VM Planning template** I made, [you can find it here](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx).
 <br>

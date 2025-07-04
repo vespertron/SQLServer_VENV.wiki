@@ -32,7 +32,10 @@ This becomes your foundation for VM planning, host capacity management, and repe
 - Separate workloads across VMs for performance and security
 - Document everything
 
-**LSS** - If you're planning virtualization, start with the host.
+##### There's a kicker, though
+My imaginary business case is that there is a parent company providing centralized services to at least two subsidiary companies. Keeping companies, interests and workflow environments discrete roughly means creating a separate `Dev`, `Staging`, and `Prod` VM for **SQL Server, Web/API, File Sharing, and Active Directory** *for each company*.
+
+**LSS** - If you're planning virtualization, start with the host. It'll help you evaluate the feasibility of your project and define your strategy.
 
 ***
 

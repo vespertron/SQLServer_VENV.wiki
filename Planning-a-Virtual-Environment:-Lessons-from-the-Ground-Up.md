@@ -70,9 +70,9 @@ For my case, I was designing a centralized services infrastructure for a parent 
 # Getting Started with Virtualization
 ## Hypervisors
 ### What on Earth is that?
-Imagine you have one big house — that’s your physical computer (called a "host"). Instead of letting just one family live there, you divide it into separate apartments. Each apartment has its own bedroom, kitchen, and bathroom. Now, multiple families can live in the same building without interfering with each other.
+Imagine you have one big house, that’s your physical computer (called a "host"). Instead of letting just one family live there, you divide it into separate apartments. Each apartment has its own bedroom, kitchen, and bathroom. Now, multiple families can live in the same building without interfering with each other.
 
-A hypervisor is like the property manager who builds and manages these apartments. It splits your physical computer into multiple virtual machines (VMs) — each acting like its own computer, running its own operating system and apps.
+A hypervisor is like the property manager who builds and manages these apartments. It splits your physical computer into multiple virtual machines (VMs), each acting like its own computer, running its own operating system and apps.
 
 **Simply put**, a hypervisor is software that lets one physical computer act like many. It creates and manages virtual machines so you can run multiple "mini-computers" inside one big one, each doing its own thing safely and separately.
 

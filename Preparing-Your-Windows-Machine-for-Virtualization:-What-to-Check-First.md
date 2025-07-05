@@ -2,7 +2,7 @@
 
 Before you spin up any virtual machines, it's essential to understand your host system's capabilities. This guide walks you through auditing your machine to determine whether it's ready to handle virtualization — and how to plan your capacity, prevent bottlenecks, and avoid common pitfalls.
 
-> ✅ If you're hands-on and ready to go, download the [vm_planning_template.xlsx](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx) for line-by-line PowerShell commands and a place to store your results.
+> ✅ If you're hands-on and ready to go, download the [vm_planning_template.xlsx](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/resource_allocation_audit_TEMPLATE.xlsx) for line-by-line PowerShell commands and a place to store your results.
 
 ## 🔧 Getting Started
 
@@ -132,7 +132,7 @@ Virtualization features may depend on up-to-date OS patches or firmware.
 
 ## 📎 Shortcuts
 
-- [Download the Planning Template](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx)  
+- [Download the Planning Template](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/resource_allocation_audit_TEMPLATE.xlsx)  
 - [PowerShell Audit Script (.psm1)](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
 
 ---

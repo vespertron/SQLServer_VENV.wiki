@@ -1,3 +1,26 @@
+# Preparation
+## Assess Feasibility
+
+## Choose a Hypervisor
+
+## Create Folders
+
+## Install ISO
+
+## Configure Networking
+
+
+# Provisioning
+## Create VMs
+> ###### A Note Before You Get Started:
+> There is a logical order to creating the VMs in your allocation plan. The logic is driven by dependencies and opportunities to clone the VMs that have already been created. Generally speaking you'll want to create them from Dev -> Staging -> Prod and from AD-DomainController -> FileShare -> SQL -> WebApp. AD and FileShare are Core Infrastructure and don't need Dev/Staging/Prod versions. SQL and WebApp do go through development cycles and so they need a separate instance each.
+
+
+#
+
+
+
+
 # Creating VMs
 ## Installations
 - **Hypervisor** - (I used [VMWare Workstation Pro](https://support.broadcom.com/group/ecx/free-downloads))
@@ -5,44 +28,6 @@
 
 ## Create VMs
 Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO.
-
-## Recommended VM Creation Order
-
-### 1. AD-DomainController
-- Why first? All other servers will:
-   - Join the domain you create here
-   - Use it for DNS and authentication
-- Tasks: Set static IP, install AD DS + DNS, create domain (e.g., corp.lab.local)
-
-### 2. FileShare
-- Why next? You might:
-   - Use it to simulate shared storage, such as Cluster Shared Volumes
-   - Share tools, SQL installers, patch files across the lab
-- Tasks: Install File Services, enable sharing, configure access
-
-### 3. SQL-Dev
-- Why next? You’ll test your multi-tenant DB logic in dev first.
-- Also helps you validate connectivity to AD, DNS, and FileShare.
-- Tasks: Install SQL Server, join domain, verify service account logins
-
-### 4. WebApp-Dev
-- Why now? This VM depends on SQL-Dev to test full stack
-- Helps you test dev environment before scaling to staging/prod
-
-### 5. SQL-Staging
-- Why now? You’re moving up the environment tiers after dev is working
-- Tasks: Install SQL Server, test failover if clustering
-
-### 6. WebApp-Staging
-- Pairs with SQL-Staging for pre-prod testing
-
-### 7. SQL-Prod
-- Deliberately late to avoid wasted effort if lower tiers fail
-- Consider snapshotting AD and FileShare before this stage
-
-### 8. WebApp-Prod
-- Final tier, validates the full-stack production simulation
-- Pairs with SQL-Prod to simulate prod traffic, scaling, etc.
 
 ## Steps to Create
 1. Open **VMWare Workstation Pro**

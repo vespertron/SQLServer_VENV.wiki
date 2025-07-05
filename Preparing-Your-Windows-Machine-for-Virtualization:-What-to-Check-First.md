@@ -56,7 +56,7 @@ VMs require solid network configuration — especially for multi-tier apps or hy
 ---
 
 ### 5. BIOS/UEFI Settings
-Some BIOS settings must be enabled before Hyper-V can be installed or used properly.
+Some BIOS settings must be enabled before any hypervisor (e.g., VMware, Hyper-V, Proxmox) can run virtual machines.
 
 - **Virtualization Extensions**: Enabled
 - **Secure Boot**: Optional, but check compatibility
@@ -147,7 +147,7 @@ Other options: **VirtualBox**, **VMware Workstation**, or **Proxmox** for more a
 Use the data you gathered to assess feasibility. Decide what kind of workload your host can realistically support.
 
 ### Add the Hypervisor  
-Once your system is validated, install the Hyper-V role (or your hypervisor of choice), and begin provisioning virtual switches and networking.
+Once your system is validated, install the your chosen hypervisor (e.g., VMware Workstation or ESXi), and configure networking and virtual storage accordingly.
 
 ### Configure Networking  
 Design internal, external, and private switches based on VM needs (e.g., AD, SQL, Web App separation).

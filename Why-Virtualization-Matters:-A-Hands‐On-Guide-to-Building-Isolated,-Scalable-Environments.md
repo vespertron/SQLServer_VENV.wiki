@@ -87,4 +87,4 @@ There are many options out there (Hyper-V, VMware, Proxmox, KVM) but the right o
 - VMware offers robust enterprise HA features but comes at a cost
 - Proxmox/KVM are great for Linux-native, open-source shops
 
-I was setting up secure SQL servers which I know will eventually be migrated to Azure Data Factory, so I leaned toward Hyper-V based on its tight integration with Windows Server, PowerShell automation, Active Directory and Azure.
+I was setting up secure SQL servers which I know will eventually be migrated to Azure Data Factory, so I leaned toward Hyper-V based on its tight integration with Windows Server, PowerShell automation, Active Directory and Azure. *However*, I was using Windows 10 **Home** (not *pro*), which is not easily compatible with Hyper-V. Plus, VMWare is what the real-world company reported to use for their enterprise. Therefore, I chose VMWare.

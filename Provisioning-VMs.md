@@ -194,3 +194,10 @@ Build your cluster VMs first, then set up Windows Failover Clustering inside the
 - Replace hostnames, IPs, and IQNs with your actual configuration.
 - The cluster must be created after iSCSI disks are visible but before adding them to CSV.
 - Side-Channel Mitigations probably aren't needed for an isolated home lab, but it's important to know what risks come with turning it off. A side channel attack gathers leakage from physical software systems, observing timing of an operation, power consumption, cache behavior, electromagnetic waves and branch predictions to infer sensitive data such as password keys. Spectre, Meltdown, L1TF and ZombieLoad are all known real-world examples of side--channel attackers. Side channel mitigations helps secure your VMs, but it also reduces performance. If you choose to turn it off, you can do that by navigating to your VM files `C:\VM-Lab\VMs`
+
+---
+
+> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.<br><br>
+> **Previous Article: [Provisioning VMs](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)**<br>
+> **Coming Soon: Building Databases**
+---

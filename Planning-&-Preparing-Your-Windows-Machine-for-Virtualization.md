@@ -1,7 +1,14 @@
-# Overview
+## Overview
 1) [Audit](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#audit-your-machine-for-resource-allocation-planning)
 2) [Plan](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#-plan-your-virtual-environment)
 3) [Install](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#install)
+
+---
+
+## 📎 Shortcuts
+
+- [Download the Planning Template](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/resource_allocation_audit_TEMPLATE.xlsx)
+- [PowerShell Audit Script (.psm1)](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
 
 ---
 
@@ -199,7 +206,17 @@ C:\VM-Lab\
 
 ---
 
-## 📎 Shortcuts
+## 🏁 Conclusion
 
-- [Download the Planning Template](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/resource_allocation_audit_TEMPLATE.xlsx)
-- [PowerShell Audit Script (.psm1)](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
+Auditing your host system is the critical first step toward building a secure, scalable virtual environment. With this groundwork in place, you can:
+
+- Choose the right hypervisor
+- Confidently plan VM configurations
+- Avoid oversubscription and performance issues
+- Prepare for future expansion or cloud migration
+
+---
+
+> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.
+
+---

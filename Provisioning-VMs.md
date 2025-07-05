@@ -1,10 +1,11 @@
-# Prerequisites
-- Hypervisor
-- ISO
-- [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
+>##### Prerequisites
+>- Hypervisor
+>- ISO
+>- [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
+>
+>These steps are completed in the [Step 1: Planning & Prepping Your Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization).
 
-These steps are completed in the [Step 1: Planning & Prepping Your Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization).
-
+---
 
 # Provisioning
 
@@ -18,8 +19,12 @@ These steps are completed in the [Step 1: Planning & Prepping Your Environment](
 - Open **VMWare Workstation Pro**
 - Click **Create a New Virtual Machine**
 - In the "Welcome to the New VM Wizard" wizard, select **Typical (recommended)**
-- In "Guest Operating System Installation", select **Installer disc image file (iso)** and browse to the ISO you've downloaded in the previous module.
+- In "Guest Operating System Installation", select **Installer disc image file (iso)** and connect to the ISO you've previously downloaded.
+- Select an operating system. *I used Microsoft Windows version Windows Server 2025.*
+- Name the VM whatever you have in your resource allocation plan, such as *"SQL-Dev"*.
+- Set Maximum disk size to your plan's storage (GB), and select "Store virtual disk as a single file".
 
+Power on this virtual machine.
 
 3. Configure
 - **Memory** (e.g., 4096 MB for 4 GB)

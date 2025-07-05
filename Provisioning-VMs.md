@@ -197,7 +197,7 @@ Build your cluster VMs first, then set up Windows Failover Clustering inside the
 
 ---
 
-> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.<br><br>
+> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: creating DBs, then eventually migrating to Azure Data Factory.<br><br>
 > **Previous Article: [Provisioning VMs](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)**<br>
 > **Coming Soon: Building Databases**
 ---

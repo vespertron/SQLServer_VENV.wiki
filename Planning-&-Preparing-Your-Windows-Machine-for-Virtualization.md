@@ -131,6 +131,9 @@ Hypervisors often depend on up-to-date firmware and OS patches.
 
 Design your VM layout based on audit results.
 
+## Memory Allocation Logic
+See this [cheat sheet](https://github.com/vespertron/SQLServer_VENV/wiki/Memory-Allocation-Logic-Cheat-Sheet-for-Virtual-Machines) for help filling in your Resource Allocation Plan.
+
 ### Example VM Allocation Table
 
 | **VM Name**         | **Purpose**                | **Environment** | **vCPUs** | **RAM (GB)** | **Storage (GB)** | **Org** |

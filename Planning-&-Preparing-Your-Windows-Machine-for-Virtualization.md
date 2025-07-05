@@ -217,6 +217,7 @@ Auditing your host system is the critical first step toward building a secure, s
 
 ---
 
-> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.
+> 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.<br><br>
+> **Next Article: [Provisioning VMs](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)**
 
 ---

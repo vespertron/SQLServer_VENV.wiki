@@ -56,6 +56,8 @@ Power or NIC failure | Complete outage | Cluster re-routes to healthy nodes
 </body>
 </html>
 
+### Basic Hyper-V HA Cluster Architecture Diagram
+
 ```
               +-------------------------------------------+
               |          Failover Cluster Manager         |

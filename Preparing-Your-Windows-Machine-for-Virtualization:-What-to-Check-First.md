@@ -98,6 +98,8 @@ Virtualization features may depend on up-to-date OS patches or firmware.
 ---
 
 ## 📝 Reference Notes & Pro Tips
+- **Understanding the Costs**
+  In a home lab environment you should be able to do most if not all of this for free, but enterprise-grade systems may require additional licensing.
 
 - **Virtualization Enabled (Yes/No)**  
   Run `systeminfo`. If you see `A hypervisor has been detected`, then virtualization *is* enabled.

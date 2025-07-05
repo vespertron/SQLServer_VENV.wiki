@@ -140,3 +140,4 @@ Add-ClusterGroupToAffinityRule -Name "Keep-SQLApart" -ClusterGroup $group2
 - You can create these VMs manually in Hyper-V Manager, or automate with New-VM.
 - Replace hostnames, IPs, and IQNs with your actual configuration.
 - The cluster must be created after iSCSI disks are visible but before adding them to CSV.
+- Side-Channel Mitigations probably aren't needed for an isolated home lab.

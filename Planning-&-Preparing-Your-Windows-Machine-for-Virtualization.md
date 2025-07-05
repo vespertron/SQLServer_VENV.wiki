@@ -1,4 +1,4 @@
-# Know Your Host: Planning Your Virtualization Environment
+# Know Your Host: Audit Your Machine For Resource Allocation Planning
 
 Before you spin up any virtual machines, it's essential to understand your host system's capabilities. This guide walks you through auditing your machine to determine whether it's ready to handle virtualization — and how to plan your capacity, prevent bottlenecks, and avoid common pitfalls.
 
@@ -139,20 +139,52 @@ Virtualization features may depend on up-to-date OS patches or firmware.
 
 ---
 
-## ➕ Next Steps
+# Prepare Your Foundation  
+Plan and document each VM and its configuration settings using the Resource Allocation template.
 
-### Choose a Hypervisor  
+###### Example
+| **VM Name** | **Purpose** | **Environment** | **vCPUs** | **RAM (GB)** | **Storage (GB)** | **Org**|
+|--|--|--|--|--|--|--|
+| AD-DomainController | Centralized Active Directory for all environments | Shared | 2 | 4 | 40 | All |
+| FileShare | Centralized file storage | Shared | 1 | 2 | 100 | All |
+| SQL-Dev | SQL Server for dev tier (multi-tenant: parent + 2 subs) | Dev | 4 | 12 | 150 | All |
+| WebApp-Dev | Web/API services for dev tier | Dev | 2 | 4 | 40 | All |
+| SQL-Staging | SQL Server for staging tier | Staging | 4 | 12 | 150 | All |
+| WebApp-Staging | Web/API services for staging tier | Staging | 2 | 4 | 40 | All |
+| SQL-Prod | SQL Server for prod tier | Prod | 4 | 12 | 150 | All |
+| WebApp-Prod | Web/API services for prod tier | Prod | 2 | 4 | 40 | All |
+| **Total** |--|--| **21**| **54** | **710** |--|
+
+# Choose & Install a Hypervisor
 If you’re on Windows Pro or Enterprise, **Hyper-V** is built-in and efficient.  
 Other options: **VirtualBox**, **VMware Workstation**, or **Proxmox** for more advanced use.
+### Which Hypervisors Does Your System Support?
 
-### Prepare Your Foundation  
-Use the data you gathered to assess feasibility. Decide what kind of workload your host can realistically support.
+### Which Hypervisors Do What You Want?
+- Operating System
+- Automation
+ You can create and configure VMs on PowerShell using the Hyper-V hypervisor, but would need additional PowerCLI technology to do the same with VMWare.
+
 
 ### Add the Hypervisor  
 Once your system is validated, install the your chosen hypervisor (e.g., VMware Workstation or ESXi), and configure networking and virtual storage accordingly.
 
 ### Configure Networking  
 Design internal, external, and private switches based on VM needs (e.g., AD, SQL, Web App separation).
+
+## Install ISO
+An ISO is a **disk image file**, a single file that contains the **complete contents and structure of an optical disc**. 
+- It contains all the files, folders, and boot information from a real disc.
+- You can "insert" it into a virtual machine, and the VM will boot from it as if it were a physical DVD in a drive.
+
+| **Use Case** | **Why ISO Is Used** |
+|--|--|
+| Installing an OS (like Windows) | It's a clean, portable installer |
+| Bootable recovery tools | Runs without needing a full OS |
+| Software deployment | Bundles everything into one file |
+| Mounting tools/utilities | Acts like a mounted disc in Windows |
+
+The official Microsoft Windows Server installation disc is [`WindowsServer2022_Eval.iso`](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022).
 
 ---
 

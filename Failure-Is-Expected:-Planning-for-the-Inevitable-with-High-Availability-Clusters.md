@@ -55,3 +55,31 @@ Power or NIC failure | Complete outage | Cluster re-routes to healthy nodes
 <!--EndFragment-->
 </body>
 </html>
+
+```
+              +-------------------------------------------+
+              |          Failover Cluster Manager         |
+              |    (Windows Server Failover Clustering)   |
+              +-------------------+-----------------------+
+                                  |
+                 +----------------+----------------+
+                 |                                 |
+     +-----------------------+       +-----------------------+
+     |  Hyper-V Host Node 1  |       |  Hyper-V Host Node 2  |
+     |  (Windows Server)     |       |  (Windows Server)     |
+     |  - Hyper-V Role       |       |  - Hyper-V Role       |
+     +----------+------------+       +----------+------------+
+                |                               |
+                |                               |
+     +----------v------------+       +----------v------------+
+     |   Shared Storage (CSV) | <---->   Shared Storage (CSV)|
+     |   - iSCSI / SMB 3.0    |       |   - iSCSI / SMB 3.0   |
+     +------------------------+       +------------------------+
+
+                   |
+           +-------v-------+
+           |   Virtual Machines   |
+           | (Highly Available)   |
+           +----------------------+
+
+```

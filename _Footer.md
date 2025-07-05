@@ -1,1 +1,1 @@
-Have a great day! -[Vesper Annstas](https://www.linkedin.com/in/vesperannstas/)
+You can do anything. -[Vesper Annstas](https://www.linkedin.com/in/vesperannstas/)

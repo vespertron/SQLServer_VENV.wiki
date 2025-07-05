@@ -25,6 +25,7 @@
            | Virtual Machines |
            | (HA-configured)  |
            +------------------+
+```
 
 ## HA Cluster Setup Checklist (VMware Lab)
 

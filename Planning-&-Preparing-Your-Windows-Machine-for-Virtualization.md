@@ -1,5 +1,5 @@
 ## Overview
-1) [Audit](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#audit-your-machine-for-resource-allocation-planning)
+1) [Audit](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization#audit-your-machine-for-resource-allocation-planning)
 2) [Plan](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#-plan-your-virtual-environment)
 3) [Install](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-%26-Preparing-Your-Windows-Machine-for-Virtualization/_edit#install)
 

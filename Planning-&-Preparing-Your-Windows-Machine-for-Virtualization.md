@@ -186,6 +186,25 @@ An ISO is a **disk image file**, a single file that contains the **complete cont
 
 The official Microsoft Windows Server installation disc is [`WindowsServer2022_Eval.iso`](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022).
 
+
+## Create Folders
+Structure your project with a well-organized file structure.
+```
+C:\VM-Lab\
+├── ISOs\
+│   └── WindowsServer2022_Eval.iso
+├── VMs\
+│   ├── AD-DomainController\
+│   ├── SQL-Dev\
+│   ├── SQL-Staging\
+│   └── ...
+├── Shared\
+│   └── Hotfixes, SQL Installer, SSMS, etc.
+├── Scripts\
+│   └── ClusterSetup.ps1, SQLProvision.ps1, etc.
+
+```
+
 ---
 
 > 🧠 This is part of a larger series where I simulate a full on-prem business architecture — parent company and subsidiaries — on a local virtualization host. Next up: provisioning VMs, creating DBs, and eventually migrating to Azure Data Factory.

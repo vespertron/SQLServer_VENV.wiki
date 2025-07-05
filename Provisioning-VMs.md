@@ -1,52 +1,9 @@
-# Preparation
-## Assess Feasibility
+# Prerequisites
+- Hypervisor
+- ISO
+- [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
 
-## Choose a Hypervisor
-### Which Hypervisors Does Your System Support?
-
-### Which Hypervisors Do What You Want?
-- Operating System
-
-- Automation
-You can create and configure VMs on PowerShell using the Hyper-V hypervisor, but would need additional PowerCLI technology to do the same with VMWare.
-
-> **Note**: The rest of this article is geared toward VMWare Workstation as the hypervisor.
-
-
-## Install ISO
-An ISO is a **disk image file**, a single file that contains the **complete contents and structure of an optical disc**. 
-- It contains all the files, folders, and boot information from a real disc.
-- You can "insert" it into a virtual machine, and the VM will boot from it as if it were a physical DVD in a drive.
-
-| **Use Case** | **Why ISO Is Used** |
-|--|--|
-| Installing an OS (like Windows) | It's a clean, portable installer |
-| Bootable recovery tools | Runs without needing a full OS |
-| Software deployment | Bundles everything into one file |
-| Mounting tools/utilities | Acts like a mounted disc in Windows |
-
-The official Microsoft Windows Server installation disc is [`WindowsServer2022_Eval.iso`](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022).
-
-
-## Create Folders
-Structure your project with a well-organized file structure.
-```
-C:\VM-Lab\
-├── ISOs\
-│   └── WindowsServer2022_Eval.iso
-├── VMs\
-│   ├── AD-DomainController\
-│   ├── SQL-Dev\
-│   ├── SQL-Staging\
-│   └── ...
-├── Shared\
-│   └── Hotfixes, SQL Installer, SSMS, etc.
-├── Scripts\
-│   └── ClusterSetup.ps1, SQLProvision.ps1, etc.
-
-```
-
-## Configure Networking
+These steps are completed in the [Step 1: Planning & Prepping Your Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization).
 
 
 # Provisioning
@@ -55,10 +12,14 @@ C:\VM-Lab\
 > ###### 💡 Pro Tip
 > There is a logical order to creating the VMs in your allocation plan. The logic is driven by dependencies and opportunities to clone the VMs that have already been created. Generally speaking you'll want to create them from Dev -> Staging -> Prod and from AD-DomainController -> FileShare -> SQL -> WebApp. AD and FileShare are Core Infrastructure and don't need Dev/Staging/Prod versions. SQL and WebApp do go through development cycles and so they need a separate instance each.
 
-1. Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO.
+1. Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO that will probably be in your `C:\VM-ISOs` folder.
 
 2. Create First VM
 - Open **VMWare Workstation Pro**
+- Click **Create a New Virtual Machine**
+- In the "Welcome to the New VM Wizard" wizard, select **Typical (recommended)**
+- In "Guest Operating System Installation", select **Installer disc image file (iso)** and browse to the ISO you've downloaded in the previous module.
+
 
 3. Configure
 - **Memory** (e.g., 4096 MB for 4 GB)

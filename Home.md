@@ -3,6 +3,7 @@
 ### Systems Administration
 ##### Step-by-Step
 1. [Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Preparing-Your-Windows-Machine-for-Virtualization:-What-to-Check-First)
+2. [Setting Up Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
 ##### Abstract
 - [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Why-Virtualization-Matters:-A-Hands%E2%80%90On-Guide-to-Building-Isolated,-Scalable-Environments)

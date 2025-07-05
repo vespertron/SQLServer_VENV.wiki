@@ -2,72 +2,58 @@
 ## Assess Feasibility
 
 ## Choose a Hypervisor
+### Which Hypervisors Does Your System Support?
+
+### Which Hypervisors Do What You Want?
+- Operating System
+
+- Automation
+You can create and configure VMs on PowerShell using the Hyper-V hypervisor, but would need additional PowerCLI technology to do the same with VMWare.
+
+- I used [VMWare Workstation Pro](https://support.broadcom.com/group/ecx/free-downloads)
+
+> The rest of this article is geared toward VMWare Workstation as the hypervisor.
 
 ## Create Folders
 
 ## Install ISO
 
+- **ISO** - 
 ## Configure Networking
 
 
 # Provisioning
+
 ## Create VMs
 > ###### A Note Before You Get Started:
 > There is a logical order to creating the VMs in your allocation plan. The logic is driven by dependencies and opportunities to clone the VMs that have already been created. Generally speaking you'll want to create them from Dev -> Staging -> Prod and from AD-DomainController -> FileShare -> SQL -> WebApp. AD and FileShare are Core Infrastructure and don't need Dev/Staging/Prod versions. SQL and WebApp do go through development cycles and so they need a separate instance each.
 
+1. Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO.
 
-#
+2. Create First VM
+- Open **VMWare Workstation Pro**
 
-
-
-
-# Creating VMs
-## Installations
-- **Hypervisor** - (I used [VMWare Workstation Pro](https://support.broadcom.com/group/ecx/free-downloads))
-- **ISO** - 
-
-## Create VMs
-Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO.
-
-## Steps to Create
-1. Open **VMWare Workstation Pro**
-
-Creation steps
-
-Configure
+3. Configure
 - **Memory** (e.g., 4096 MB for 4 GB)
 - **Processors** → set Number of processors: 1, Number of cores per processor: 2 (for 2 cores)
 - **Hard Disk** → adjust to match your plan (40–150 GB)
 - **CD/DVD** → make sure your ISO is mounted
 - **Network Adapter** → switch to Host-only or Custom: VMnet2 to isolate from internet
+<br>
 💡 Tip: You can also clone this VM later to create the others quickly.
 
-<html>
-<body>
-<!--StartFragment--><h3 data-start="1011" data-end="1046">Step 2: Create Additional VMs</h3>
-<p data-start="1047" data-end="1096">Repeat "Create New VM" or <strong data-start="1073" data-end="1095">clone the first VM</strong>:</p>
-<ul data-start="1097" data-end="1212">
-<li data-start="1097" data-end="1135">
-<p data-start="1099" data-end="1135">Right-click → <strong data-start="1113" data-end="1123">Manage</strong> → <strong data-start="1126" data-end="1135">Clone</strong></p>
-</li>
-<li data-start="1136" data-end="1170">
-<p data-start="1138" data-end="1170">Choose <strong data-start="1145" data-end="1170">“Create a full clone”</strong></p>
-</li>
-<li data-start="1171" data-end="1212">
-<p data-start="1173" data-end="1212">Name it (<code data-start="1182" data-end="1191">SQL-Dev</code>, <code data-start="1193" data-end="1205">WebApp-Dev</code>, etc.)</p>
-</li>
-</ul>
-<p data-start="1214" data-end="1250">Repeat until you have 2–3 VMs ready.</p>
-<hr data-start="1252" data-end="1255">
-<h3 data-start="1257" data-end="1314">✅ Step 3: Connect All VMs to the Same Virtual Network</h3>
-<p data-start="1315" data-end="1355">Use VMware's <strong data-start="1328" data-end="1354">Virtual Network Editor</strong>:</p>
-<ol data-start="1356" data-end="1639">
-<li data-start="1356" data-end="1432">
-<p data-start="1359" data-end="1432">In Workstation Pro:<br data-start="1378" data-end="1381">
-<code data-start="1384" data-end="1390">Edit</code> → <code data-start="1393" data-end="1417">Virtual Network Editor</code> → Run as Admin</p>
-</li>
-<li data-start="1433" data-end="1639">
-<p data-start="1436" data-end="1508">Choose or create a <strong data-start="1455" data-end="1477">Host-only (VMnet1)</strong> or <strong data-start="1481" data-end="1500">Custom (VMnet2)</strong> network</p>
+## Create Remaining VMs
+- Repeat "Create New VM" or **clone the first VM**:
+- Right-click → **Manage** → **Clone**
+- Choose **“Create a full clone”**
+- Name it `SQL-Dev`, `WebApp-Dev`, etc.)
+- Repeat until you have 2–3 VMs ready.
+
+## Connect All VMs to the Same Virtual Network
+Use VMware's **Virtual Network Editor**:
+In Workstation Pro: `Edit` → `Virtual Network Editor` → Run as Admin
+
+Choose or create a **Host-only (VMnet1)** or **Custom (VMnet2)** network
 <ul data-start="1512" data-end="1639">
 <li data-start="1512" data-end="1572">
 <p data-start="1514" data-end="1572">Make sure <strong data-start="1524" data-end="1539">DHCP is off</strong> if you want to assign static IPs</p>

@@ -85,3 +85,72 @@ Power or NIC failure | Complete outage | Cluster re-routes to healthy nodes
            +----------------------+
 
 ```
+
+✅ Hyper-V HA Cluster Setup Checklist (Windows Server)
+🔧 Prerequisites
+✅ Windows Server Datacenter Edition (or Standard with limited clustering)
+
+✅ All nodes have Hyper-V and Failover Clustering features enabled
+
+✅ Nodes are domain-joined to the same Active Directory domain
+
+✅ All nodes have two NICs (one for management, one for cluster traffic)
+
+✅ Shared storage (iSCSI or SMB 3.0 file share) for Cluster Shared Volumes (CSV)
+
+🛠️ Step-by-Step Setup
+1. Prepare the Servers
+Install Windows Server on each host (e.g., Node1, Node2).
+
+Configure IP settings: Static IPs for management and cluster networks.
+
+Install Hyper-V and Failover Clustering roles:
+
+powershell
+Copy
+Edit
+Install-WindowsFeature -Name Hyper-V, Failover-Clustering -IncludeManagementTools
+2. Configure Shared Storage
+Set up iSCSI Target on a third server or NAS.
+
+Use iSCSI Initiator to connect each Hyper-V host to the target.
+
+Format the shared disk as NTFS and take it offline (will be managed by the cluster later).
+
+3. Validate the Cluster
+Open Failover Cluster Manager.
+
+Run "Validate Configuration..." wizard.
+
+Includes network, storage, and system tests.
+
+Fix any issues before proceeding.
+
+4. Create the Cluster
+Still in Failover Cluster Manager, choose "Create Cluster..."
+
+Select the nodes (e.g., Node1 and Node2).
+
+Assign a cluster name and IP.
+
+Enable storage for use as Cluster Shared Volume (CSV).
+
+5. Add Roles / Virtual Machines
+Use Failover Cluster Manager to create or add High Availability Roles.
+
+Add existing or new VMs to the cluster.
+
+Ensure VMs are stored on shared CSV storage.
+
+6. Test Failover
+Right-click a VM → Move → Live Migration to test.
+
+Simulate node failure by shutting down one host and verifying VMs restart elsewhere.
+
+🧰 Optional Enhancements
+Add a third node for quorum reliability.
+
+Configure dynamic quorum and witness disk or file share witness.
+
+Set up SCVMM (System Center Virtual Machine Manager) for advanced cluster orchestration.
+

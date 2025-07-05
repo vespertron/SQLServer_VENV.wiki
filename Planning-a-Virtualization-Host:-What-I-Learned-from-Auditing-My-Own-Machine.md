@@ -87,9 +87,9 @@ So… I set out to simulate an **on-prem architecture** and ended up planning a 
 ---
 
 ### 🧩 Want to Try It Yourself?
-- [VM Planning Template 📊](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/vm_planning_template.xlsx)
+- [VM Planning Template 📊](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/resource_allocation_audit_TEMPLATE.xlsx)
 - [PowerShell Audit Cheat Sheet 💻](https://github.com/vespertron/SQLServer_VENV/blob/main/docs/get_sys_info.psm1)
-- [Full write-up for the nerds 🤓](https://github.com/vespertron/SQLServer_VENV/wiki/Setting-Up-a-Hypervisor-for-the-First-Time)
+- [Full write-up for the nerds 🤓](https://github.com/vespertron/SQLServer_VENV/wiki/Preparing-Your-Windows-Machine-for-Virtualization:-What-to-Check-First)
 
 ---
 

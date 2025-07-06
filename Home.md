@@ -3,8 +3,8 @@
 ## Systems Administration
 ---
 #### Step-by-Step
-1. [Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
-2. [Setting Up Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
+1. [Planning Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
+2. [Setting Up Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
 #### Quick Reference
 - [Memory Allocation Logic for Virtual Machines](https://github.com/vespertron/SQLServer_VENV/wiki/Memory-Allocation-Logic-for-Virtual-Machines)

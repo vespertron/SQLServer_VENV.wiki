@@ -27,6 +27,23 @@
 Power on this virtual machine.
 
 3. Configure
+
+Choose the Right Virtual Network Type
+
+Create Virtual Switches (Hyper-V)
+
+Assign NICs to Each VM
+
+Static IP or DHCP?
+
+Test the Network
+
+Best Practices
+- Create one NIC per network role (e.g., one for external access, one for internal DB traffic)
+- Use naming conventions for switches and NICs (e.g., vSwitch-Prod, SQL-NIC)
+- Consider VLANs if you’re simulating enterprise environments with isolation
+- Document each VM’s IP, hostname, and MAC address
+
 - **Memory** (e.g., 4096 MB for 4 GB)
 - **Processors** → set Number of processors: 1, Number of cores per processor: 2 (for 2 cores)
 - **Hard Disk** → adjust to match your plan (40–150 GB)

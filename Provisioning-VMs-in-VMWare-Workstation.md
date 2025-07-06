@@ -15,13 +15,6 @@ Prerequisites
 7. Configure the OS and memory by right-clicking on the VM name in the My Computer menu on the left and navigating to Settings. Use your Resource Allocation Plan to set the Memory, Number of Processors, and Number of Cores Per Processor. In CD/DVD set the connection to Use ISO image file if you haven't already.
 8. While in Settings, preempt some Windows errors by going to CD/DVD (SATA), click Advanced, and switch from SATA to IDE. Then go to the Options tab at the top of Virtual Machine Settings, go to Advanced, and switch the Firmware type from UEFI to BIOS.
 
-## Power On the Machine
-- Select the operating system you want to install: **Windows Server 2022 Datacenter Evaluation (Desktop Experience)**
-- What do you want to install? **Custom**
-- Customize Settings (create password)
-- Do you want to allow your PC to be discoverable by other PCs and devices on this network? **Yes**
-- You should see Server Manager where you'll proceed with the network configuration below.
-
 ---
 > 💡 **Pro Tips**
 > - Store your VM files in a logical folder structure such as
@@ -37,8 +30,23 @@ Prerequisites
 > - **Create your VMs in order of dependency**: *Domain Controllers -> Dev -> Staging -> Prod*. This way you'll be able to test your network configuration as you go.
 > - See [Troubleshoot Windows 2022 ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Troubleshoot-Windows-2022-ISO) **when** your ISO download is corrupted or... *something*.
 
-
 ---
 
+## Power On the Machine
+- Select the operating system you want to install: **Windows Server 2022 Datacenter Evaluation (Desktop Experience)**
+- What do you want to install? **Custom**
+- Customize Settings (create password)
+- Do you want to allow your PC to be discoverable by other PCs and devices on this network? **Yes**
+- You should see Server Manager where you'll proceed with the network configuration below.
+
+
 # Step 2: Network Setup
+1. Rename the computer
+2. Set a static IP (recommended)
+3. install updates
+4. turn of IE enhanced security configuration (for admins)
+5. add features you want on every VM (for Golden Image)
+6. clean and shut down to create template
+
+# Step 3: Clone and Customize Each VM
 

@@ -1,4 +1,4 @@
-# Query Optimization Cheat Sheet  
+# Quick Reference: Query Optimization
 _For CentralServicesDB (Shared Services Platform)_
 
 ---

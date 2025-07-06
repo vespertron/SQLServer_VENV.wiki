@@ -1,29 +1,27 @@
-# Articles
+# Systems Administration
 
-## Systems Administration
-
-#### Step-by-Step
+### Step-by-Step
 1. [Planning Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
 2. [Setting Up Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
-#### Quick Reference
+### Quick Reference
 - [Memory Allocation Logic for Virtual Machines](https://github.com/vespertron/SQLServer_VENV/wiki/Memory-Allocation-Logic-for-Virtual-Machines)
 
-#### Troubleshooting
+### Troubleshooting
 - [Troubleshoot Windows 2022 ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Troubleshoot-Windows-2022-ISO)
 
-#### Abstract
+### Abstract
 - [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Why-Virtualization-Matters:-A-Hands%E2%80%90On-Guide-to-Building-Isolated,-Scalable-Environments)
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
-<br>
+---
 
-## Database Administration
+# Database Administration
 
-#### Quick Reference
+### Quick Reference
 - [SQL Query Optimization](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization)
-#### Abstract
+### Abstract
 - [Architecting for Growth: System‐Level and Multi‐Tenant Design for Centralized Services](https://github.com/vespertron/SQLServer_VENV/wiki/Architecting-for-Growth:-System%E2%80%90Level-and-Multi%E2%80%90Tenant-Design-for-Centralized-Services)
 
 

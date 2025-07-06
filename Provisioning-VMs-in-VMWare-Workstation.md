@@ -53,8 +53,27 @@ With Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Contro
 ### 3. install updates
 - start menu > check for updates > Install now > Restart when prompted
 
-### 4. turn of IE enhanced security configuration (for admins)
+### 4. turn off IE enhanced security configuration (for admins)
+- Server Manager > Local Server > IE Enhanced Security Configuration > Set to Off (for Administrator only).
+
 ### 5. add features you want on every VM (for Golden Image)
+<br>
+
+| Feature | Purpose |
+|--|--|
+| .NET Framework 3.5 | Needed for legacy apps or services like SQL Server Agent|
+| .NET Framework 4.x | Required for modern apps, PowerShell, and some admin tools |
+| PowerShell ISE | Helpful scripting interface for sysadmins |
+| RSAT: Group Policy Management Tools | Useful if you want to configure policies on non-DC VMs |
+| Telnet Client | Lightweight tool for testing ports and service availability |
+| Windows Server Backup | Built-in tool for file-level or system state backups |
+| Failover Clustering (Optional) | If you plan on clustering VMs (e.g. SQL) later |
+| Remote Server Administration Tools (RSAT) | Admin tools for DNS, DHCP, AD (choose selectively) |
+| SNMP Service (Optional) | For monitoring tools like PRTG or Zabbix |
+| Windows Defender Features | Baseline protection for malware |
+|WoW64 Support (Optional) | 32-bit app support if you’ll run older software |
+| IIS Management Console (Optional) | Install separately from IIS core if needed for troubleshooting web apps without running a web server |
+
 ### 6. clean and shut down to create template
 
 # Step 3: Clone and Customize Each VM

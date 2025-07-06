@@ -19,9 +19,9 @@ Prerequisites
 > │   |   ├── AD-DomainController/
 > |   |   └── etc.
 > ````
-> - Start with a *"Golden Image"* that you can clone for a more standardized and efficient flow. (i.e., "Base" VM)
-> - Create your VMs in order of dependency: *Domain Controllers -> Dev -> Staging -> Prod*. This way you'll be able to test your network configuration as you go.
-> - See [Troubleshoot Windows 2022 ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Troubleshoot-Windows-2022-ISO) **WHEN** your ISO download is corrupted or... *something*.
+> - Start with a **"Golden Image"** that you can clone for a more standardized and efficient flow. (i.e., "Base" VM)
+> - **Create your VMs in order of dependency**: *Domain Controllers -> Dev -> Staging -> Prod*. This way you'll be able to test your network configuration as you go.
+> - See [Troubleshoot Windows 2022 ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Troubleshoot-Windows-2022-ISO) *WHEN* your ISO download is corrupted or... *something*. Because that is likely to happen.
 
 
 ---

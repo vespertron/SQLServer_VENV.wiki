@@ -1,6 +1,6 @@
 # Articles
 
-### Systems Administration
+## Systems Administration
 ##### Step-by-Step
 1. [Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
 2. [Setting Up Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
@@ -13,7 +13,7 @@
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
-### Database Administration
+## Database Administration
 - [Architecting for Growth: System‐Level and Multi‐Tenant Design for Centralized Services](https://github.com/vespertron/SQLServer_VENV/wiki/Architecting-for-Growth:-System%E2%80%90Level-and-Multi%E2%80%90Tenant-Design-for-Centralized-Services)
 
 <br>

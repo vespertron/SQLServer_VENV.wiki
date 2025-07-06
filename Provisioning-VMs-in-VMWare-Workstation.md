@@ -17,8 +17,10 @@ Prerequisites
 
 ## Power On the Machine
 - Select the operating system you want to install: **Windows Server 2022 Datacenter Evaluation (Desktop Experience)**
-- What do you want to install? **Custom*
-
+- What do you want to install? **Custom**
+- Customize Settings (create password)
+- Do you want to allow your PC to be discoverable by other PCs and devices on this network? **Yes**
+- You should see Server Manager where you'll proceed with the network configuration below.
 
 ---
 > 💡 **Pro Tips**

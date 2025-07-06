@@ -47,7 +47,7 @@ If you're following your resource allocation plan, then you may have already giv
 - Reboot when prompted.
 
 ### 2. Set a static IP (recommended)
-In Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Controller and the IP address has changed. Your SQL client can't connect. Your backups fail. Your remote desktop bookmark goes to the wrong machine. Suddenly, you're debugging phantom errors that are actually just DHCP reassignments. DHCP is really only acceptable for Dev/Test VMs with no dependencies. For everything else, a static IP is either strongly recommended or absolutely needed.
+With Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Controller and the IP address has changed. Your SQL client can't connect. Your backups fail. Your remote desktop bookmark goes to the wrong machine. Suddenly, you're debugging phantom errors that are actually just DHCP reassignments. DHCP is really only acceptable for your golden image (since you'll be configuring each clone's IPs separately) Dev/Test VMs with no dependencies. For everything else, a static IP is either strongly recommended or absolutely needed.
 - Server Manager > Local Server > Ethernet > Properties > IPv4 Settings.
 - Configure IP, Subnet, Gateway, and DNS if you want consistent networking (especially for your Domain Controller).
 

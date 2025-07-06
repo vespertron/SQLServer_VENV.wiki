@@ -51,6 +51,7 @@ With Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Contro
 - Navigate to Server Manager > Local Server > Ethernet() hyperlink "IPv4 address assigned by DHCP, IPv6 enabled" (takes you to Network Connections) > Click the Ethernet0 Network > Properties > highlight "Internet Protocol Version 4 (TCP/IPv4)" > Click Properties > click the radial for "Use the following IP address" and fill in your IP address, subnet mask, and default gateway. Then use the radial for Use the following DNS server addresses and enter those. Click "Ok" and close the properties wizard.
 
 ### Connect to the internet
+Switching from DHCP to Static IP may disconnect you from the internet, which will prevent you from installing updates, etc...
 NAT (or maybe Bridged)
 <br>
 PowerShell / CMD > ipconfig, ping 8.8.8.8, ping google.com

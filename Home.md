@@ -16,7 +16,7 @@
 ### Abstract
 - [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Why-Virtualization-Matters:-A-Hands%E2%80%90On-Guide-to-Building-Isolated,-Scalable-Environments)
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
-- [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
+- [Virtualization, Networking, & Admin Essentials](https://github.com/vespertron/SQLServer_VENV/wiki/TIL:-Virtualization,-Networking,-&-Admin-Essentials)
 
 ---
 

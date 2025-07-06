@@ -15,6 +15,11 @@ Prerequisites
 7. Configure the OS and memory by right-clicking on the VM name in the My Computer menu on the left and navigating to Settings. Use your Resource Allocation Plan to set the Memory, Number of Processors, and Number of Cores Per Processor. In CD/DVD set the connection to Use ISO image file if you haven't already.
 8. While in Settings, preempt some Windows errors by going to CD/DVD (SATA), click Advanced, and switch from SATA to IDE. Then go to the Options tab at the top of Virtual Machine Settings, go to Advanced, and switch the Firmware type from UEFI to BIOS.
 
+## Power On the Machine
+- Select the operating system you want to install: **Windows Server 2022 Datacenter Evaluation (Desktop Experience)**
+- What do you want to install? **Custom*
+
+
 ---
 > 💡 **Pro Tips**
 > - Store your VM files in a logical folder structure such as

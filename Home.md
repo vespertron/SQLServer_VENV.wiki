@@ -5,6 +5,7 @@
 2. [Setting Up Your Virtual Environment - VMWare](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs-in-VMWare-Workstation)
 
 ### Quick Reference
+- [Choosing a Hypervisor](https://github.com/vespertron/SQLServer_VENV/wiki/Choosing-a-Hypervisor)
 - [VM Provisioning - VMWare](https://github.com/vespertron/SQLServer_VENV/wiki/VM-Provisioning-%E2%80%90-VMWare-Workstation-Pro)
 - [Memory Allocation Logic for Virtual Machines](https://github.com/vespertron/SQLServer_VENV/wiki/Memory-Allocation-Logic-for-Virtual-Machines)
 

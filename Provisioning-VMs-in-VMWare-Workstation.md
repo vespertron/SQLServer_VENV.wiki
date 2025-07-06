@@ -41,12 +41,19 @@ Prerequisites
 
 
 # Step 2: Network Setup
-1. Rename the computer
-2. Set a static IP (recommended)
-3. install updates
-4. turn of IE enhanced security configuration (for admins)
-5. add features you want on every VM (for Golden Image)
-6. clean and shut down to create template
+### 1. Rename the computer
+If you're following your resource allocation plan, then you may have already given your VM the name you want it to have in the initial creation, but if not you can change that here:
+- Server Manager > Local Server > Click the computer name > Change.
+- Reboot when prompted.
+
+### 2. Set a static IP (recommended)
+- Server Manager > Local Server > Ethernet > Properties > IPv4 Settings.
+- Configure IP, Subnet, Gateway, and DNS if you want consistent networking (especially for your Domain Controller).
+
+### 3. install updates
+### 4. turn of IE enhanced security configuration (for admins)
+### 5. add features you want on every VM (for Golden Image)
+### 6. clean and shut down to create template
 
 # Step 3: Clone and Customize Each VM
 

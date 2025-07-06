@@ -5,6 +5,9 @@
 1. [Planning Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
 2. [Setting Up Your Virtualization Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
+##### Troubleshooting
+- Troubleshooting Windows 2022 ISO
+
 ##### Abstract
 - [Why Virtualization Matters: A Hands-On Guide to Building Isolated, Scalable Environments](https://github.com/vespertron/SQLServer_VENV/wiki/Why-Virtualization-Matters:-A-Hands%E2%80%90On-Guide-to-Building-Isolated,-Scalable-Environments)
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)

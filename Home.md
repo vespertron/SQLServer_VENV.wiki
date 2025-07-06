@@ -1,7 +1,7 @@
 # Articles
----
+
 ## Systems Administration
----
+
 #### Step-by-Step
 1. [Planning Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
 2. [Setting Up Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
@@ -17,9 +17,10 @@
 - [What I Learned from Auditing My Own Machine](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-a-Virtualization-Host:-What-I-Learned-from-Auditing-My-Own-Machine)
 - [Security Best Practices](https://github.com/vespertron/SQLServer_VENV/wiki/Security-Overview)
 
----
+<br>
+
 ## Database Administration
----
+
 #### Quick Reference
 - [SQL Query Optimization](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization)
 #### Abstract

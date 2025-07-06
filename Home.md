@@ -5,7 +5,9 @@
 2. [Setting Up Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
 ### Quick Reference
+- [VM Provisioning](https://github.com/vespertron/SQLServer_VENV/wiki/VM-Provisioning-%E2%80%90-VMWare-Workstation-Pro)
 - [Memory Allocation Logic for Virtual Machines](https://github.com/vespertron/SQLServer_VENV/wiki/Memory-Allocation-Logic-for-Virtual-Machines)
+
 
 ### Troubleshooting
 - [Troubleshoot Windows 2022 ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Troubleshoot-Windows-2022-ISO)

@@ -50,6 +50,11 @@ If you're following your resource allocation plan, then you may have already giv
 With Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Controller and the IP address has changed. Your SQL client can't connect. Your backups fail. Your remote desktop bookmark goes to the wrong machine. Suddenly, you're debugging phantom errors that are actually just DHCP reassignments. DHCP is really only acceptable for your golden image (since you'll be configuring each clone's IPs separately) Dev/Test VMs with no dependencies. For everything else, a static IP is either strongly recommended or absolutely needed.
 - Navigate to Server Manager > Local Server > Ethernet() hyperlink "IPv4 address assigned by DHCP, IPv6 enabled" (takes you to Network Connections) > Click the Ethernet0 Network > Properties > highlight "Internet Protocol Version 4 (TCP/IPv4)" > Click Properties > click the radial for "Use the following IP address" and fill in your IP address, subnet mask, and default gateway. Then use the radial for Use the following DNS server addresses and enter those. Click "Ok" and close the properties wizard.
 
+### Connect to the internet
+NAT (or maybe Bridged)
+<br>
+PowerShell / CMD > ipconfig, ping 8.8.8.8, ping google.com
+
 ### 3. install updates
 - start menu > check for updates > Install now > Restart when prompted
 

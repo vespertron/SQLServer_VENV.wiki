@@ -1,7 +1,7 @@
 ---
 >##### [Prerequisites](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
->   ✅ Hypervisor<br>
->   ✅ ISO<br>
+>   ✅ [Hypervisor](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)<br>
+>   ✅ [ISO](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)<br>
 >   ✅ [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
 
 ---

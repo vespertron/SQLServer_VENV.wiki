@@ -51,6 +51,8 @@ With Dynamic Host Configuration Protocol (DHCP), you can boot your Domain Contro
 - Navigate to Server Manager > Local Server > Ethernet() hyperlink "IPv4 address assigned by DHCP, IPv6 enabled" (takes you to Network Connections) > Click the Ethernet0 Network > Properties > highlight "Internet Protocol Version 4 (TCP/IPv4)" > Click Properties > click the radial for "Use the following IP address" and fill in your IP address, subnet mask, and default gateway. Then use the radial for Use the following DNS server addresses and enter those. Click "Ok" and close the properties wizard.
 
 ### 3. install updates
+- start menu > check for updates > Install now > Restart when prompted
+
 ### 4. turn of IE enhanced security configuration (for admins)
 ### 5. add features you want on every VM (for Golden Image)
 ### 6. clean and shut down to create template

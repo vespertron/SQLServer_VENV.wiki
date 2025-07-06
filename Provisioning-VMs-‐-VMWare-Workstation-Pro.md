@@ -8,10 +8,6 @@
 
 # Provisioning
 
-## Create VMs
-> ###### 💡 Pro Tip
-> There is a logical order to creating the VMs in your allocation plan. The logic is driven by dependencies and opportunities to clone the VMs that have already been created. Generally speaking you'll want to create them from Dev -> Staging -> Prod and from AD-DomainController -> FileShare -> SQL -> WebApp. AD and FileShare are Core Infrastructure and don't need Dev/Staging/Prod versions. SQL and WebApp do go through development cycles and so they need a separate instance each.
-
 1. Use the resource allocation plan you created in [step 1]. Create `C:\VM-Lab` to save my VMs and `C:\VM-ISOs` for the ISO that will probably be in your `C:\VM-ISOs` folder.
 
 2. Create First VM

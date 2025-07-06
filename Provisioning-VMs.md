@@ -1,9 +1,8 @@
->##### Prerequisites
->- Hypervisor
->- ISO
->- [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
->
->These steps are completed in the [Step 1: Planning & Prepping Your Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization).
+---
+>##### [Prerequisites](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
+>   ✅ Hypervisor<br>
+>   ✅ ISO<br>
+>   ✅ [Resource Allocation Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/virtualization/docs/resource_allocation_audit_TEMPLATE.xlsx)
 
 ---
 

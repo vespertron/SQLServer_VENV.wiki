@@ -12,7 +12,7 @@ Prerequisites
 4. Guest Operating System Installation: **I will install the operating system later** (You can try to browse to the ISO here, but in my experience that's more likely to fail with a Windows error down the road than adding it in later steps.) *-- Click Next >*
 5. Guest Operating System: **Microsoft Windows**, Version: **Windows Server 2022** *-- Click Next >*
 6. Virtual Machine Name: **example: "Base," "AD-DomainController," "SQL-Dev"**, Location: **example: C:\VM-Lab\VMs\Base** *-- Click Next >*
-7. Configure the memory by right-clicking on the VM name in the My Computer menu on the left and navigating to Settings. Use your Resource Allocation Plan to set the Memory, Number of Processors, and Number of Cores Per Processor.
+7. Configure the OS and memory by right-clicking on the VM name in the My Computer menu on the left and navigating to Settings. Use your Resource Allocation Plan to set the Memory, Number of Processors, and Number of Cores Per Processor. In CD/DVD set the connection to Use ISO image file if you haven't already.
 8. While in Settings, preempt some Windows errors by going to CD/DVD (SATA), click Advanced, and switch from SATA to IDE. Then go to the Options tab at the top of Virtual Machine Settings, go to Advanced, and switch the Firmware type from UEFI to BIOS.
 
 ---

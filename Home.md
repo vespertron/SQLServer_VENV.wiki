@@ -2,7 +2,7 @@
 
 ### Step-by-Step
 1. [Planning Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-&-Preparing-Your-Windows-Machine-for-Virtualization)
-2. [Setting Up Your Virtual Environment](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
+2. [Setting Up Your Virtual Environment - VMWare](https://github.com/vespertron/SQLServer_VENV/wiki/Provisioning-VMs)
 
 ### Quick Reference
 - [VM Provisioning](https://github.com/vespertron/SQLServer_VENV/wiki/VM-Provisioning-%E2%80%90-VMWare-Workstation-Pro)

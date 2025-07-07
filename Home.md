@@ -27,6 +27,8 @@
 
 ### Quick Reference
 - [SQL Query Optimization](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization)
+- [Database Size & Growth Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Database-Size-&-Growth-Strategy)
+
 ### Abstract
 - [Architecting for Growth: System‐Level and Multi‐Tenant Design for Centralized Services](https://github.com/vespertron/SQLServer_VENV/wiki/Architecting-for-Growth:-System%E2%80%90Level-and-Multi%E2%80%90Tenant-Design-for-Centralized-Services)
 

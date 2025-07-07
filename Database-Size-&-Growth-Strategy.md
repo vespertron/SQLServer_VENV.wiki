@@ -1,9 +1,9 @@
 # To get the current data volume of an existing database
 
 - To get the size of the **entire database**: `EXEC sp_spaceused;`
-- To get the size of a specific table: `EXEC sp_spaceused 'dbo.YourTableName';`
-- For all user tables: `EXEC sp_MSforeachtable 'EXEC sp_spaceused [?]';`
-- For a detailed query to get space used per table, use `sys.dm_db_partition_stats` + `sys.allocation_units`:
+- To get the size of a **specific table**: `EXEC sp_spaceused 'dbo.YourTableName';`
+- For all **user tables**: `EXEC sp_MSforeachtable 'EXEC sp_spaceused [?]';`
+- For a detailed query to get **space used per table**, use `sys.dm_db_partition_stats` + `sys.allocation_units`:
 ```
 SELECT 
     t.name AS TableName,
@@ -59,3 +59,4 @@ Add 20-30% for indexing and overhead: `Estimated size = Raw row size x number of
 | Customers | Email | VARCHAR(100) | 50 | 10000 | 500000 | **0.476837** |
 | Customers | CreatedDate | DATETIME | 8 | 10000 | 80000 | **0.076294** |
 
+# Creating Filegroups

@@ -1,3 +1,5 @@
+A **filegroup** is a logical container that groups data files together as a way to organize and manage database files. This allows for better performance and easier administration.
+
 # Goals of a Filegroup Strategy
 - **Performance**: Parallel I/O by spreading data across multiple disks.
 - **Manageability**: Isolate heavy tables or partitions.
@@ -72,3 +74,6 @@ ON PRIMARY (
 | Backups | You can restore by filegroup, useful for large data warehouses. |
 | Partitioning | Combine with partitioned tables for enterprise-scale databases. |
 | Documentation | Document which objects belong to which filegroups for maintainability. |
+
+## Resources
+- [Microsoft: Database files and filegroups](https://learn.microsoft.com/en-us/sql/relational-databases/databases/database-files-and-filegroups?view=sql-server-ver17)

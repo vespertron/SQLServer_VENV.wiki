@@ -114,7 +114,7 @@ Use FILEGROWTH = 256–512MB                               Use FILEGROWTH = 512M
 
 ```
 
-**Example Setup:**
+## Example Setup:
 ```
 CREATE DATABASE MyDB
 ON PRIMARY (

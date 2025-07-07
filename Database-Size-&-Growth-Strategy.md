@@ -1,3 +1,6 @@
+# Use case: Setting Up Filegroups
+[CREATE DATABASE: Designing a Filegroup Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Designing-a-Filegroup-Strategy)
+
 # To get the current data volume of an existing database
 
 - To get the size of the **entire database**: `EXEC sp_spaceused;`

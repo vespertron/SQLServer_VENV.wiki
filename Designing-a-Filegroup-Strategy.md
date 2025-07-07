@@ -15,9 +15,9 @@ SQL Server files can grow automatically from their originally specified size. Wh
 
 Each file can also have a maximum size specified. If a maximum size isn't specified, the file can continue to grow until it has used all available space on the disk. This feature is especially useful when SQL Server is used as a database embedded in an application where the user doesn't have convenient access to a system administrator. The user can let the files autogrow as required to reduce the administrative burden of monitoring free space in the database and manually allocating additional space.
 
-#### 1. How large is the initial dataset, and how fast with it grow?
+### 1. How large is the initial dataset, and how fast with it grow?
 **Why it matters**: This determines your starting `SIZE` and how aggressive your `FILEGROWTH` should be.
-- Estimate current data volume: system tables, small erference tables, etc.
+- Estimate current data volume: system tables, small reference tables, etc.
 - Forecast future growth: based on business expansion, new features, or logging needs.
 
 *Rule of thumb:* Set SIZE large enough to avoid immediate autogrowth and FILEGROWTH large enough to minimize frequent disk fragmentation.

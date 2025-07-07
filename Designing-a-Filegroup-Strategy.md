@@ -81,3 +81,6 @@ ADD FILE (
 - **Archive** filegroup: for partitioned or historical data.
 
 Assign objects using `ON [FilegroupName]` when creating tables or indexes.
+
+# Resources
+- [Database Size & Growth Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Database-Size-&-Growth-Strategy)

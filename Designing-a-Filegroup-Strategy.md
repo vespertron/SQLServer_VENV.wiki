@@ -8,8 +8,12 @@ A **filegroup** is a logical container that groups data files together as a way 
 - **Compliance**: Isolate data for regulatory purposes.
 
 # Primary Filegroup (Required)
-- **Contains**: System tables, metadata, and objects not assigned to other filegroups.
-- **Keep it minimal**, ideally just system metadata and small utility tables.
+The **primary filegroup** contains startup information for the database, and points to other files in the database. Every database has a primary data file, or `.mdf`.
+
+### Recommendations for Size and Growth:
+SQL Server files can grow automatically from their originally specified size. When you define a file, you can specify a specific growth increment. Every time the file is filled, it increases its size by the growth increment. If there are multiple files in a filegroup, they won't autogrow until all the files are full.
+
+Each file can also have a maximum size specified. If a maximum size isn't specified, the file can continue to grow until it has used all available space on the disk. This feature is especially useful when SQL Server is used as a database embedded in an application where the user doesn't have convenient access to a system administrator. The user can let the files autogrow as required to reduce the administrative burden of monitoring free space in the database and manually allocating additional space.
 
 **Example Setup:**
 ```
@@ -77,3 +81,5 @@ ON PRIMARY (
 
 ## Resources
 - [Microsoft: Database files and filegroups](https://learn.microsoft.com/en-us/sql/relational-databases/databases/database-files-and-filegroups?view=sql-server-ver17)
+- [Microsoft: Pages and Extents Architecture Guide](https://learn.microsoft.com/en-us/sql/relational-databases/pages-and-extents-architecture-guide?view=sql-server-ver17)
+- [Microsoft: Manage the size of the transaction log file](https://learn.microsoft.com/en-us/sql/relational-databases/logs/manage-the-size-of-the-transaction-log-file?view=sql-server-ver17#Recommendations)

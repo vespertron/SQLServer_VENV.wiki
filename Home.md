@@ -22,6 +22,9 @@
 
 # Database Administration
 
+### Step-by-Step
+1. [Designing a Filegroup Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Designing-a-Filegroup-Strategy)
+
 ### Quick Reference
 - [SQL Query Optimization](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization)
 ### Abstract

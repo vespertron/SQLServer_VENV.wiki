@@ -23,7 +23,12 @@
 # Database Administration
 
 ### Step-by-Step
-1. [Designing a Filegroup Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Designing-a-Filegroup-Strategy)
+1. Planning Your Database
+2. [Designing a Filegroup Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Designing-a-Filegroup-Strategy)
+3. Create Database, Schemas, Tables, Indexes, Triggers
+4. Populate with Data
+5. Analyze Slow-Running Queries for Index Tuning
+5. ETL Setup
 
 ### Quick Reference
 - [SQL Query Optimization](https://github.com/vespertron/SQLServer_VENV/wiki/Query-Optimization)
@@ -31,7 +36,6 @@
 
 ### Abstract
 - [Architecting for Growth: System‐Level and Multi‐Tenant Design for Centralized Services](https://github.com/vespertron/SQLServer_VENV/wiki/Architecting-for-Growth:-System%E2%80%90Level-and-Multi%E2%80%90Tenant-Design-for-Centralized-Services)
-
 
 ---
 

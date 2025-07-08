@@ -11,6 +11,7 @@ Go make some coffee and get a snack...
 [Database Planning](https://github.com/vespertron/SQLServer_VENV/blob/main/database/docs/database_planning.xlsx)
 
 ---
+# Gather Requirements
 
 The more databases you build, the more you'll want to tailor this initial information structure to suit your needs. Maybe you won't need all of this and it's just bloat, or maybe you need even more information than what's here. This template is just a starting point.
 
@@ -37,3 +38,15 @@ The more databases you build, the more you'll want to tailor this initial inform
 | parent_account_id | INT || NULL ||| 4 | 5100 |
 | is_active | BIT |||| DEFAULT1 |1 | 1 |
 
+# Bytes to Megabytes
+The bytes you've estimated per record per field will likely add up to Megabytes, which is what the database's `FILEGROUPS` will be configured in. The simple calculation to translate bytes to megabytes is:
+<br>
+<br>
+`Bytes / 1048576`
+<br>
+<br>
+##### Explanation:
+- 1 MB is equal to 1024 KB.
+- 1 KB is equal to 1024 bytes.
+- Therefore, 1 MB is equal to 1024 * 1024 = 1,048,576 bytes.
+- By dividing the number of bytes by 1,048,576, you are converting it to megabytes. 

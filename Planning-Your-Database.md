@@ -4,7 +4,7 @@ Before you can set your database size and growth attributes you'll need to know 
 This means calculating **bytes per row** of **each table** x **count of rows**, and adding the **size of code files** like indexes, stored procedures, and system objects. This means mapping out every table, field, and expected row count before you start writing code. 
 <br>
 <br>
-Go make some coffee and get a snack...
+Go make some coffee and get a snack. These instructions are short, but the process is long.
 
 ---
 
@@ -51,7 +51,7 @@ All of the bytes you've estimated - per record, per field, per table- will likel
 - Therefore, 1 MB is equal to 1024 * 1024 = 1,048,576 bytes.
 - By dividing the number of bytes by 1,048,576, you are converting it to megabytes. 
 
-By documenting your database plan in this way, you've almost built your `CREATE TABLES` query already. The table specification columns are meant to be ordered in a way that's easy to read for developers who are writing the SQL statements:
+By documenting your database plan in this way, you've pretty much built your `CREATE TABLES` statement already. The table specification columns are meant to be ordered in a way that's easy to read for developers who are writing the SQL statements:
 ```sql
 
 CREATE TABLE [finance].[chart_of_accounts] (

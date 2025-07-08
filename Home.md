@@ -20,7 +20,7 @@
 
 ---
 
-# Database Administration
+# Data Architecture & Development
 
 ### Step-by-Step
 1. [Planning Your Database](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-Your-Database)

@@ -23,7 +23,7 @@
 # Database Administration
 
 ### Step-by-Step
-1. Planning Your Database
+1. [Planning Your Database](https://github.com/vespertron/SQLServer_VENV/wiki/Planning-Your-Database)
 2. [Designing a Filegroup Strategy](https://github.com/vespertron/SQLServer_VENV/wiki/Designing-a-Filegroup-Strategy)
 3. Create Database, Schemas, Tables, Indexes, Triggers
 4. Populate with Data

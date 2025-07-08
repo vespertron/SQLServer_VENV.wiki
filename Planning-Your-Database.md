@@ -26,8 +26,8 @@ The more databases you build, the more you'll want to tailor this initial inform
 
 **Example Table Details**
 - **Table Name**: `[fin].[chart_of_accounts]`
-- **Initial Row Count**: 30
-- **Expected Growth Rate**: fixed
+- **Initial Row Count**: [30]
+- **Expected Growth Rate**: [fixed]
 
 | Field Name | Data Type | Key Relationship | Nullable | Indexing | Logic | Byte Count | Sample Data |
 |--|--|--|--|--|--|--|--|
@@ -39,7 +39,7 @@ The more databases you build, the more you'll want to tailor this initial inform
 | is_active | BIT |||| DEFAULT1 |1 | 1 |
 
 # Bytes to Megabytes
-The bytes you've estimated per record per field will likely add up to Megabytes, which is what the database's `FILEGROUPS` will be configured in. The simple calculation to translate bytes to megabytes is:
+All of the bytes you've estimated - per record, per field, per table- will likely add up to multiple Megabytes, which is what the database's `FILEGROUPS` will be configured in. The simple calculation to translate bytes to megabytes is:
 <br>
 <br>
 `Bytes / 1048576`
@@ -50,3 +50,16 @@ The bytes you've estimated per record per field will likely add up to Megabytes,
 - 1 KB is equal to 1024 bytes.
 - Therefore, 1 MB is equal to 1024 * 1024 = 1,048,576 bytes.
 - By dividing the number of bytes by 1,048,576, you are converting it to megabytes. 
+
+By documenting your database plan in this way, you've almost built your `CREATE TABLES` query already. The table specification columns are meant to be ordered in a way that's easy to read for developers who are writing the SQL statements:
+```sql
+
+CREATE TABLE [finance].[chart_of_accounts] (
+   [account_id]         INT            PRIMARY KEY
+  ,[account_code]       NVARCHAR(20)                NOT NULL
+  ,[account_name]       NVARCHAR(100)               NOT NULL
+  ,[account_type]       NVARCHAR(50)
+  ,[parent_account_id]  INT                         NULL
+  ,[is_active]          BIT                                    DEFAULT 1
+);
+```

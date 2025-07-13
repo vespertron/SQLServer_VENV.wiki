@@ -1,3 +1,7 @@
+## Prerequisites
+
+[Database Plan](https://github.com/vespertron/SQLServer_VENV/blob/main/database/docs/database_planning.xlsx)
+
 # Indexes
 
 | Criteria | Explanation | Examples |
